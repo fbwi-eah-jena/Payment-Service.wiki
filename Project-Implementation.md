@@ -11,6 +11,9 @@ As the other services like the Orderservice or the Ordermanager were already wri
 You can test if Node.js was installed by typing this into your console:
 
 `$ node`
+
+If Node.js is installed successfully it should look like this:
+
 ## MySQL Database
 ## MQTT
 ## Editor
