@@ -8,6 +8,8 @@ As the other services like the Orderservice or the Ordermanager were already wri
 ### Installing Node.js
 1. Download the latest Node.js installer for your operating system from https://nodejs.org/en/
 2. Install Node.js using the previously downloaded installer by following the installation instructions
+You can test if Node.js was installed by typing this into your console:
+`node`
 ## MySQL Database
 ## MQTT
 ## Editor
