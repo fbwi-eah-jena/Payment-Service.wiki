@@ -13,6 +13,7 @@ You can test if Node.js was installed by typing this into your console:
 `$ node`
 
 If Node.js is installed successfully it should look like this:
+
 [[images/wiki_001.PNG]]
 ## MySQL Database
 ## MQTT
