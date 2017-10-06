@@ -19,6 +19,21 @@ If Node.js is installed successfully it should look like this:
 ***
 
 ## MySQL Database
+# General Information
+We needed to set up a database in order to handle the data that is used during the payment process. As we already had experiences with MySQL databases we decided to use one. To simplify the installation of the MySQL database we used XAMPP. XAMPP has MySQL database already installed and provides an easy to use user interface that is called phpMyAdmin.
+# Installation
+1. Download the latest XAMPP installer for your operation system from https://www.apachefriends.org/de/index.html
+2. Install XAMPP using the previously downloaded installer by following the installation instructions
+# Starting the MySQL Database
+1. Start the XAMPP Control Panel which is located in the installation directory
+2. Start the MySQL database by clicking on the corresponding start button
+3. Start the Apache Webserver that provides the MySQL database user interface by clicking on the corresponding start button
+# Starting phpMyAdmin
+To start the user interface you need the ip address of the server the mysql database and the apache webserver are installed on. The user interface is used to configure your future databases. Implying the MySQL database is installed on your local machine you simply need to follow this url: http://localhost/phpmyadmin/index.php
+
+If everything works fine you should see the phpMyAdmin user interface
+
+Congratulations! You have successfully installed your MySQL database for later use.
 ## MQTT
 ## Editor
 # Backend Implementation
