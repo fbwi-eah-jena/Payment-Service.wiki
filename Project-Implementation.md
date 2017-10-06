@@ -42,6 +42,8 @@ To start the user interface you need the ip address of the server the mysql data
 
 If everything works fine you should see the phpMyAdmin user interface
 
+[[images/wiki_005.PNG]]
+
 Congratulations! You have successfully installed your MySQL database for later use.
 ## MQTT
 ## Editor
