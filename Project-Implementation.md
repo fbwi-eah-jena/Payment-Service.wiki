@@ -46,6 +46,16 @@ If everything works fine you should see the phpMyAdmin user interface
 
 Congratulations! You have successfully installed your MySQL database for later use.
 ## MQTT
+### What is MQTT?
+MQTT is a connectivity protocol for machine-to-machine or IoT communication that was designed to be extremely lightweight. MQTT clients subscribe to specific topics they are interested in. Once another client publishes a message with the mentioned topic, the client that subscribed to this topic will receive the MQTT message that was published. This communication is handled by the so called MQTT broker. The MQTT broker needs to be installed first in order to handle MQTT subscriptions respectively MQTT publishes.
+
+[[images/wiki_006.png]]
+
+### Installing MQTT
+1. Download the latest Mosquitto Installer for your operation system from https://mosquitte.org/
+2. Install MQTT using the previously downloaded installer by following the installation instructions. **Notice that you need additional files to run the MQTT broker which can be downloaded following the links that are provided during the installation**
+### Starting the MQTT Broker
+For Windows: You can start the MQTT broker by starting mosquito.exe that is located in the installation folder.
 ## Editor
 # Backend Implementation
 ## Implementation PayPal Express Checkout
