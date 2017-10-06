@@ -26,6 +26,7 @@ We needed to set up a database in order to handle the data that is used during t
 2. Install XAMPP using the previously downloaded installer by following the installation instructions
 # Starting the MySQL Database
 1. Start the XAMPP Control Panel which is located in the installation directory
+[[images/wiki_002.PNG]]
 2. Start the MySQL database by clicking on the corresponding start button
 3. Start the Apache Webserver that provides the MySQL database user interface by clicking on the corresponding start button
 # Starting phpMyAdmin
