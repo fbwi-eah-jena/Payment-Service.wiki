@@ -26,9 +26,17 @@ We needed to set up a database in order to handle the data that is used during t
 2. Install XAMPP using the previously downloaded installer by following the installation instructions
 # Starting the MySQL Database
 1. Start the XAMPP Control Panel which is located in the installation directory
+
 [[images/wiki_002.PNG]]
+
 2. Start the MySQL database by clicking on the corresponding start button
+
+[[images/wiki_003.PNG]]
+
 3. Start the Apache Webserver that provides the MySQL database user interface by clicking on the corresponding start button
+
+[[images/wiki_004.PNG]]
+
 # Starting phpMyAdmin
 To start the user interface you need the ip address of the server the mysql database and the apache webserver are installed on. The user interface is used to configure your future databases. Implying the MySQL database is installed on your local machine you simply need to follow this url: http://localhost/phpmyadmin/index.php
 
