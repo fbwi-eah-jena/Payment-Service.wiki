@@ -37,3 +37,8 @@ The Payment Service uses a .JSON config file to store the database name, the hos
 # PayPal API Configuration
 # Nodemailer Configuration
 # Starting the Application
+To start the Payment Service simply navigate into the root folder of the Payment Service and type this into your console:
+
+`$ npm start`
+
+Please note that the database and the MQTT need to be started to successfully run the Payment Service.
