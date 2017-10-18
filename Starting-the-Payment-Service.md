@@ -1,5 +1,6 @@
 # Database Setup
 You can create the database by using the following code:
+
 `CREATE DATABASE paymentdb;
 CREATE TABLE paymentdb.orders (
   id int(10) UNSIGNED AUTO_INCREMENT PRIMARY KEY,
