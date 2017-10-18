@@ -61,7 +61,7 @@ MQTT is a connectivity protocol for machine-to-machine or IoT communication that
 Congratulations! You have successfully installed the MQTT broker for later use.
 
 ### Starting the MQTT Broker
-For Windows: You can start the MQTT broker by starting mosquito.exe that is located in the installation folder.
+For Windows: You can start the MQTT broker by starting the mosquito.exe which is located in the installation folder.
 
 ***
 
