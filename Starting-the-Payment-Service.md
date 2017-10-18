@@ -24,7 +24,15 @@ To create the required columns you can use this code:
 
 ## Preparing the Payment Service
 
-The Payment Service uses a config file to store username, 
+The Payment Service uses a .JSON config file to store the database name, the host adress, password and username. The config file is located in root folder of the Payment Service. Please alter this values depending on your database configuration:
+
+    "paymentdb" : 
+       {
+          "host" : "YOUR HOST ADRESS"
+          "user" : "YOUR USERNAME"
+          "password" : "YOUR PASSWORD"
+          "db" : "YOUR DATABASE"
+       }
 
 # PayPal API Configuration
 # Nodemailer Configuration
