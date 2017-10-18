@@ -1,7 +1,7 @@
 # Database Setup
 You can create the database by using the following code:
 
-`CREATE DATABASE paymentdb;
+`CREATE DATABASE paymentdb;`
 
 CREATE TABLE paymentdb.orders (
 
