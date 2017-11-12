@@ -1,5 +1,5 @@
 # Initial Analysis
-At the start of the project we analyzed which services our _Payment-Service_ needs to rely on. After checking the existing source code (especially the parts where MQTT was used) we figured out dependencies between our service, the _Ordermanager_ and the _Orderservice_.
+At the start of the project we analyzed which services our _Payment-Service_ must rely on. After checking the existing source code (especially the parts where MQTT was used) we figured out it is the _Orderservice_ and the _Ordermanager_.
 ## Sub Systems
 ### Orderservice
 The _Orderservice_ is the web-frontend for "fancy drink"-customers. The customer is able the arrange his own individual drink by choosing different ingredients (e.g. orange juice, currant puree & banana pieces).
