@@ -239,12 +239,40 @@ Finally the payment service checks if the payment was successful or unsuccessful
      else{
       // do something with the data object
       if(data.success){
-       // behaviour when everything went fine
+       // payment successful
+       // do something
+      }
       else{
-       // behaviour when something went wrong during the payment process
+       // payment unsuccessful
+       // do something
       }
      }
     };
+
+When the payment was successful the payment service..
+
+.. sets the status of corresponding order id to "1" using a SQL query
+
+    sqlquery = 'UPDATE orders SET status = 1 WHERE orderid = ' + mysql.escape(invoiceNumber);
+
+.. executes the query on the database
+
+    db.query(sqlquery, function(err, result){
+     if(err){...}
+     else{...}
+    });
+    
+.. publishes a MQTT message with the topic "payment/done" and the orderid as data
+
+    const mqttClient = mqtt.connect(conf.mqttbroker);
+    mqttClient.publish("payment/done", invoiceNumber);
+
+.. renders the success page
+
+   res.render('paymentsuccess');
+
+    
+
 
 ## Implementation Braintree Payments
 # Frontend Implementation
