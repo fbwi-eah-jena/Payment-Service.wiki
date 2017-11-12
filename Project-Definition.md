@@ -31,8 +31,10 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 ### Payment-Service
 * The payment service publishes MQTT messages with the topic "payment/done" once the payment for a specific order-id was successfull
+
 `mqttClient.publish("payment/done", invoiceNumber);`
 * The payment services subcribes to MQTT messages with the topic "order/accept#" which are published by the ordermanager
+
 `mqttClient.subscribe('order/accept');`
  
 # Project Goals
