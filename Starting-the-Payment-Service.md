@@ -70,8 +70,10 @@ You can find additional information about the nodemailer configuration for use w
 **Keep in mind that Nodemailer only works with SMTP. POP3 or IMAP are NOT supported.**
 
 # Starting the Application
-To start the Payment Service simply navigate into the root folder of the Payment Service and type this into your console:
+To start the Payment Service simply navigate into the root folder of the _Payment-Service_ and type this into your console:
 
 `$ npm start`
 
-Please note that the database and the MQTT need to be started to successfully run the Payment Service.
+Please note that the database and the MQTT need to be started to successfully run the Payment Service. Check the console for MQTT and Database connection status. If everything is connected it should look like this:
+
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/service.PNG?raw=true)
