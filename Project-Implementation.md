@@ -217,6 +217,36 @@ Now the basic order data is written into our database, but the payment service n
 
 This HTML form submits the customer data via GET request to our HTTP server.
 
+The data is then..
+
+.. parsed
+
+    var orderid = url.parse(req.url, true).query.orderid;
+    var name = url.parse(req.url, true).query.name;
+    var mail = url.parse(req.url, true).query.mail;
+    var firstname = url.parse(req.url, true).query.firstname;
+    var lastname = url.parse(req.url, true).query.lastname;
+    var street = url.parse(req.url, true).query.street;
+    var city = url.parse(req.url, true).query.city;
+    var citycode = url.parse(req.url, true).query.citycode;
+
+.. written into a SQL query
+
+    var sqlquerydata = "UPDATE orders SET " +
+     "firstname = " + mysql.escape(firstname) + ", "+
+     "lastname = " + mysql.escape(lastname) + ", "+
+     "street = " + mysql.escape(street) + ", "+
+     "city = " + mysql.escape(city) + ", "+
+     "citycode = " + mysql.escape(citycode) +
+     " WHERE orderid = " + mysql.escape(sqlorderid);
+
+.. and pushed to the database
+
+    db.query(sqlquerydata, function(err, result){
+     if(err) {...}
+     elese {...}   
+    };
+
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
 # Frontend Implementation
