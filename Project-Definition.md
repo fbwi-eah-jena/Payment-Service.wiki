@@ -14,7 +14,7 @@ The _Ordermanager_ receives the customer orders from the _Orderservice_, writes 
 The paymentservice does rely on the _Ordermanager_ because..
 * our service uses the order-id which is created by the _Ordermanager_ to fill its own database
 
-For more information about the _Ordermanager_ please visit the [_Orderservice_ documentation](https://github.com/fbwi-eah-jena/i4.0-demo/wiki).
+For more information about the _Ordermanager_ please visit the [_Ordermanager_ documentation](https://github.com/fbwi-eah-jena/i4.0-demo/wiki).
 ## Overall System
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overview.jpg?raw=true)
 
