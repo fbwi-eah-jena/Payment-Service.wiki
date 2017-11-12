@@ -103,7 +103,7 @@ If you need further information regarding express please visit the [Express Home
 ***
 
 ## Other dependencies
-There are some npm modules that need to be installed in order to run the payment service. Please install all all modules listed here: 
+There are some npm modules that need to be installed in order to run the payment service. Please install all modules listed here: 
 
 ### Installing nodemailer
 The nodemailer module is responsible for sending out emails within the payment service.
