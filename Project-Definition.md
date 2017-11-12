@@ -7,10 +7,14 @@ The Orderservice is the web-frontend for "fancy drink"-customers. The customer i
 The payment service does rely on the orderservice because..
 * our service needs to know which price to invoice and this depends on chosen ingredients
 * our service needs to get the customers e-mail adress in order to send the link to the payment-service
+
+For more information about the orderservice please visit the orderservice documentation.
 ### Ordermanager
 The Ordermanager receives the customer orders from the orderservice, writes the order data into its own database and sends back a order-id.
 The paymentservice does rely on the ordermanager because..
 * our services uses the order-id which was created by the ordermanager to fill its own database
+
+For more information about the ordermanager please visit the orderservice documentation.
 ## Overall System
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overview.jpg?raw=true)
 
@@ -32,7 +36,7 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 `mqttClient.subscribe('order/#');`
 
-*The ordermanager has its own database
+* The ordermanager has its own database (i40_orders)
 ### Payment-Service
 * The payment service publishes MQTT messages with the topic "payment/done" once the payment for a specific order-id was successfull
 
@@ -41,7 +45,7 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 `mqttClient.subscribe('order/accept');`
  
-* The payment service has its own database
+* The payment service has its own database (paymentdb)
 
 Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation) if you need further information
 # Project Goals
