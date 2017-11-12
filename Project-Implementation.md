@@ -284,7 +284,7 @@ If the order **has not been paid** the data is
 
 Now that all data has been collected the overview page will give the customer an overview about his order. To provide the overview the backend needs to push the data into the view engine by..
 
-.. writing the data into variables (this is hard-coded as the MQTT message from the orderservice does not provide this information yet)
+.. writing the data into variables
 
     // this variables have been defined above
     var orderid = url.parse(req.url, true).query.orderid;
@@ -310,7 +310,10 @@ Now that all data has been collected the overview page will give the customer an
      pieces: pieces.name
     });
 
-## Implementation PayPal Express Checkout
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overviewpage.png?raw=true)
+
+## Implementing Paypal Express Checkout
+
 ## Implementation Braintree Payments
 # Frontend Implementation
 ## Styleguide
