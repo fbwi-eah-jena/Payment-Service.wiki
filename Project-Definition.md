@@ -60,6 +60,6 @@ Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Ser
 * **Goal S2:** Other services need to know when an order has been paid
 
 ## General goals
-* Goal G1: The payment service must track which orders have been paid or not paid
-* Goal G2: the payment service must store customer data for the checkout process 
-* Goal G3: The payment service must store customer data for legal reasons
+* **Goal G1:** The payment service must track which orders have been paid or not paid
+* **Goal G2:** the payment service must store customer data for the checkout process 
+* **Goal G3:** The payment service must store customer data for legal reasons
