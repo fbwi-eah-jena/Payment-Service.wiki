@@ -18,3 +18,7 @@
  * Step 5: [Implementing the PayPal Express Checkout](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#implementing-paypal-express-checkout)
  ### [Frontend Implementation](https://github.com)
 ## Starting the Payment-Service
+ * [Database Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
+ * [PayPal API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
+ * [Nodemailer Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
+ * [Starting the Application](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#starting-the-application)
