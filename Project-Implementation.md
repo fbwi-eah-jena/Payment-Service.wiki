@@ -225,6 +225,27 @@ Now the payment service can start the payment process:
      }
     });
 
+Finally the payment service checks if the payment was successful or unsuccessful by..
+
+.. parsing the URL that was provided by PayPal
+
+    var token = url.parse(req.url, true).query.token;
+    var payerid = url.parse(req.url, true).query.PayerID;
+
+.. using the paypal.detail function with the both variables above as parameters
+
+    paypal.detail(token, payerid, function(err, data, invoiceNumber, price){
+     if(err){...}
+     else{
+      // do something with the data object
+      if(data.success){
+       // behaviour when everything went fine
+      else{
+       // behaviour when something went wrong during the payment process
+      }
+     }
+    };
+
 ## Implementation Braintree Payments
 # Frontend Implementation
 ## Styleguide
