@@ -95,6 +95,8 @@ http://localhost:3001/anyurl
 
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/homepage.png?raw=true)
 
+***
+
 This HTML form submits the customer data via GET request to our HTTP server.
 
 First the payment service checks if the order id that has been submitted has been paid already by..
