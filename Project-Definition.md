@@ -16,6 +16,7 @@ The paymentservice does rely on the ordermanager because..
 This picture shows all services that are communicating with eachother via MQTT. To learn more about MQTT please [check the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#mqtt).
 ### Orderservice
 * The orderservice publishes an MQTT message with the topic "order/new" everytime a order is triggered
+
 `mqttClient.publish("order/new",data);`
 * The orderservice subscribes to MQTT messages with the topic "order/accept/#" which are published by the ordermanager
 `mqttClient.subscribe('order/accept/#')`
