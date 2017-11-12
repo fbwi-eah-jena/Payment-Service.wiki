@@ -105,7 +105,7 @@ First the _Payment-Service_ checks if the order id that has been submitted has b
 
       var query = db.query({sql: sqlquery})
 
-I used a simple if branch to define the behaviour of the _Payment-Service_ once the query has been executed:
+It uses a simple if branch to define the behaviour of the _Payment-Service_ once the query has been executed:
 
     if(rows.status == 1){
      // order has been paid already
