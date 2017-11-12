@@ -100,7 +100,16 @@ If you need further information regarding express please visit the [Express Home
 ## Other dependencies
 There are some npm modules that need to be installed in order to run the payment service. Please install all all modules listed here: 
 
+### Installing nodemailer
+The nodemailer module is responsible for sending out emails within the payment service.
 
+To install nodemailer, navigate into the payment service root folder and type this into your console:
+ 
+`$ npm install nodemailer`
+
+The node package manager should now install express.
+
+If you need further information regarding express please visit the [Nodemailer Homepage](https://nodemailer.com/about/).
 
 ***
 ## Editor
