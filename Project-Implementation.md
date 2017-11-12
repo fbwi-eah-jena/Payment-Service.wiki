@@ -83,7 +83,9 @@ Navigate into the payment service root folder and type this into your console:
  
 `$ npm install express`
 
-The node package manager should now install express. If you need further information regarding express please visit the [Express Homepage](http://expressjs.com/de/) or the [GitHub documentation](https://github.com/expressjs/express/)
+The node package manager should now install express.
+
+If you need further information regarding express please visit the [Express Homepage](http://expressjs.com/de/) or the [GitHub documentation](https://github.com/expressjs/express/)
 
 ## Other dependencies
 There are some npm modules that need to be installed in order to run the payment service. Please install all all modules listed here: 
