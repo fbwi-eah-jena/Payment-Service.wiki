@@ -13,11 +13,11 @@ The paymentservice does rely on the ordermanager because..
 * our services uses the order-id which was created by the ordermanager to fill its own database
 ## Overall System
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overview.jpg?raw=true)
-This picture shows all services that are communicating with eachother via MQTT. To learn more about MQTT please see [check the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#mqtt).
-
+This picture shows all services that are communicating with eachother via MQTT. To learn more about MQTT please [check the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#mqtt).
+### Orderservice
 * The orderservice publishes an MQTT message with the topic "order/new" everytime a order is triggered
 * The orderservice subscribes to MQTT messages with the topic "order/accept/#" which are published by the ordermanager
-
+### Ordermanager
 * The ordermanager publishes a MQTT messages with the topic "order/accept/#" once it wrote down the order data into the database
 * The ordermanager subscribes to MQTT messages with the topic "order/new" which are published by the orderservice
 # Project Goals
