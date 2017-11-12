@@ -6,7 +6,7 @@
 ## Environment Setup
  * [Node.JS](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#nodejs)
  * [MySQL Database](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#mysql-database)
- * [MQTT](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#mysql-database)
+ * [MQTT](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#mqtt)
  * [Express](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#express)
  * [Other dependencies](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#other-dependencies)
 ## Project Implementation  
