@@ -45,3 +45,12 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation) if you need further information
 # Project Goals
+
+## Customer related goals
+* The customer must be capable of paying for his drink(s)
+* The customer must receive a link after he ordered a drink that gets him to the payment service
+* The customer must know if his payment was successfull or unsuccessfull
+
+## General goals
+* Other services need to know when an order has been paid
+* The payment service needs to track which orders have been paid or not paid
