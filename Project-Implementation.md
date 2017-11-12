@@ -1,8 +1,6 @@
 # Backend Implementation
 ## Step 1: Receiving MQTT messages with data
-The payment service gets data everytime a order has been accepted by the ordermanager.
-
-The payment service subscribes to MQTT messages the ordermanager publishes:
+The _Payment-Service_ gets data everytime a order has been accepted by the ordermanager by subscribing to the ordermanagers topic.
 
 `mqttClient.subscribe('order/accept');`
 
@@ -36,7 +34,7 @@ Now when the payment service receives a MQTT message with the above mentioned to
 
     var orderdata = {"id":null, "json":message.toString(), "status":0, "token":token, "orderid":id};
 
-.. queries our database to insert the data while creating a new row for every order
+.. queries the database to insert the data while creating a new row for every order
 
     var db = msysql.createConnection({
      ...
