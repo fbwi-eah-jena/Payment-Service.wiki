@@ -18,7 +18,7 @@ For more information about the _Ordermanager_ please visit the [_Ordermanager_ d
 ## Overall System
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overview.jpg?raw=true)
 
-This picture shows all services that are communicating with eachother via MQTT. To learn more about MQTT please [check the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#mqtt).
+This image shows all services that are communicating with eachother via MQTT. To learn more about MQTT please [check the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#mqtt).
 ### Orderservice
 * The _Orderservice_ publishes an MQTT message with the topic "order/new" everytime a order is triggered
 
