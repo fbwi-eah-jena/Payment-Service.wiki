@@ -196,13 +196,24 @@ Now we are using the paypal.pay function to actually start the payment process. 
 
 We get the first four parameters querying our database by
 
-.. writing a sql query 
+.. writing a sql query that uses mysql.escape to prevent SQL injections
 
-     var sqlquery = "SELECT price, currency, description FROM orders WHERE orderid = " + mysql.escape(sqlorderid);
+    var sqlquery = "SELECT price, currency, description FROM orders WHERE orderid = " + mysql.escape(sqlorderid);
 
-    
+.. executing the query on our database
 
+    db.query(sqlquery, function (err, result){
+    if(err){...}
+    else{...}
 
+.. and writing them into variables
+
+    // this variable has been defined before
+    var invoice = orderid.id;
+
+    var price = result[0].price;
+    var description = result[0].description;
+    var currency = result[0].currency;
 
 ## Implementation Braintree Payments
 # Frontend Implementation
