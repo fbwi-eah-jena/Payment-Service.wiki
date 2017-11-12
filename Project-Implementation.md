@@ -185,6 +185,25 @@ First the payment service must initialize the PayPal Express Checkout:
      true);
 
 Please check [this part of the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#paypal-api-configuration) for more information about the initialization.
+
+Now we are using the paypal.pay function to actually start the payment process. The function needs 5 parameters:
+
+ * invoice number (we use the order id as invoice number)
+ * price (hard-coded to 5 EUR as the orderservice does not provide a price yet)
+ * description
+ * currency (is always EUR)
+ * requireAddress ("requireAdress": true / false)
+
+We get the first four parameters querying our database by
+
+.. writing a sql query 
+
+     var sqlquery = "SELECT price, currency, description FROM orders WHERE orderid = " + mysql.escape(sqlorderid);
+
+    
+
+
+
 ## Implementation Braintree Payments
 # Frontend Implementation
 ## Styleguide
