@@ -11,8 +11,8 @@
  * [Other dependencies](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#other-dependencies)
 ## Project Implementation  
  ### [Backend Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#backend-implementation)
- * Step 1:
- * Step 2:
- * Step 3:
- * Step 4:
- * Step 5:
+ * Step 1: [Receiving MQTT messages with data](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#step-1-receiving-mqtt-messages-with-data)
+ * Step 2: [Processing the data & sending email](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#step-2-processing-the-data--sending-email)
+ * Step 3: [Completing the data for checkout](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#step-3-completing-the-data-for-checkout)
+ * Step 4: [Providing data for the overview page](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#step-4-providing-data-for-the-overview-page)
+ * Step 5: [Implementing the PayPal Express Checkout](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#implementing-paypal-express-checkout)
