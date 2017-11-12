@@ -53,10 +53,17 @@ Congratulations! You have successfully installed your MySQL database for later u
 MQTT is a connectivity protocol for machine-to-machine or IoT communication that was designed to be extremely lightweight. MQTT clients subscribe to specific topics they are interested in. Once another client publishes a message with the mentioned topic, the client that subscribed to this topic will receive the MQTT message that was published. This communication is handled by the so called MQTT broker. The MQTT broker needs to be installed first in order to handle MQTT subscriptions respectively MQTT publishes.
 
 [[images/wiki_006.png]]
+### Installing the MQTT npm module
+Navigate into the payment service root folder and type this into your console:
+
+`$ npm install mqtt`
+
+The node package manager should now install express.
+
+If you need further information regarding the mqtt npm module please visit the [corresponding npm page](https://www.npmjs.com/package/mqtt).
 
 ### Installing the MQTT-Broker (Mosquitto)
-
-There are several [online hosted MQTT-Broker](https://www.cloudmqtt.com/) but we decided to host our own. To do so wie decided to use Mosquitto as MQTT Broker.
+There are several [online hosted MQTT-Broker](https://www.hivemq.com/try-out/) but we decided to host our own. To do so wie decided to use Mosquitto as MQTT Broker.
 
 1. Download the latest Mosquitto Installer for your operation system from the [Mosquitto homepage](https://mosquitto.org/)
 2. Install MQTT using the previously downloaded installer by following the installation instructions. **Notice that you need additional files to run the MQTT broker which can be downloaded following the links that are provided during the installation**
@@ -77,11 +84,17 @@ Navigate into the payment service root folder and type this into your console:
 `$ npm install express`
 
 The node package manager should now install express. If you need further information regarding express please visit the [Express Homepage](http://expressjs.com/de/) or the [GitHub documentation](https://github.com/expressjs/express/)
-***
 
+## Other dependencies
+There are some npm modules that need to be installed in order to run the payment service. Please install all all modules listed here: 
+
+
+
+***
 ## Editor
 # Backend Implementation
-## MQTT
+## Getting the data
+
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
 # Frontend Implementation
