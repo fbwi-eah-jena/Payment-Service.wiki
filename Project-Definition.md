@@ -21,6 +21,8 @@ This picture shows all services that are communicating with eachother via MQTT. 
 * The orderservice subscribes to MQTT messages with the topic "order/accept/#" which are published by the ordermanager
 
 `mqttClient.subscribe('order/accept/#');`
+
+*The orderservice has no database
 ### Ordermanager
 * The ordermanager publishes a MQTT messages with the topic "order/accept/#" once it wrote down the order data into the database
 
@@ -29,6 +31,7 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 `mqttClient.subscribe('order/#');`
 
+*The ordermanager has its own database
 ### Payment-Service
 * The payment service publishes MQTT messages with the topic "payment/done" once the payment for a specific order-id was successfull
 
@@ -37,7 +40,7 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 `mqttClient.subscribe('order/accept');`
  
-Please see [https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation](this part of the documentation) 
+* The payment service has its own database
 
-if you need further information
+Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation) if you need further information
 # Project Goals
