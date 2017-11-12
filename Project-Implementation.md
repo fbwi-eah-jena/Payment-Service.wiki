@@ -213,9 +213,9 @@ Now the basic order data is written into our database, but the payment service n
 * City
 * Citycode
 
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/homepage.png?raw=true)
 
-
-
+This HTML form submits the customer data via GET request to our HTTP server.
 
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
