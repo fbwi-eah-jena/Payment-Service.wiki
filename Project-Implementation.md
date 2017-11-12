@@ -143,6 +143,21 @@ If you need further information regarding the url module please visit the [GitHu
 ## Editor
 # Backend Implementation
 ## Getting the data
+The payment service gets data everytime a order has been accepted by the ordermanager.
+
+First the application subscribes to MQTT messages the ordermanager publishes:
+
+`mqttClient.subscribe('order/accept');`
+
+As the payment service may subscribe to more than one topic i used a if branch to define the behaviour depending on the MQTT messages topic:
+
+    mqttClient.on('message', (topic, message) => {
+     ...
+     if(topic == "order/accept"){
+     }
+    }
+
+
 
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
