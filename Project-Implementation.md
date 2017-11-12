@@ -206,13 +206,13 @@ Please check [this part of the documentation](https://github.com/fbwi-eah-jena/P
 
 The _Payment-Service_ is using the paypal.pay function for the payment process. The function needs 5 parameters:
 
- * invoice number (we use the order id as invoice number)
+ * invoice number (the _Payment-Service_ uses the order id as invoice number)
  * price (hard-coded to 5 EUR as the _Orderservice_ does not provide a price yet)
  * description
  * currency (is always EUR)
  * requireAddress ("requireAdress": true / false)
 
-We get the first four parameters querying our database by
+The _Payment-Service_ gets the first four parameters querying our database by
 
 .. writing a sql query that uses mysql.escape to prevent SQL injections:
 
