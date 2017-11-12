@@ -4,7 +4,7 @@ The _Payment-Service_ gets data everytime a order has been accepted by the order
 
 `mqttClient.subscribe('order/accept');`
 
-As the payment service may subscribe to more than one topic it uses a if branch to define the behaviour depending on the MQTT messages topic:
+As the _Payment-Service_ may subscribe to more than one topic it uses a if branch to define the behaviour depending on the MQTT messages topic:
 
     mqttClient.on('message', (topic, message) => {
      ...
@@ -18,7 +18,7 @@ As the payment service may subscribe to more than one topic it uses a if branch 
 
 ## Step 2: Processing the data & sending email
 
-Now when the payment service receives a MQTT message with the above mentioned topic it..
+Now when the _Payment-Service_ receives a MQTT message with the above mentioned topic it..
 
 .. parses the data that came with the above mentioned MQTT message
 
@@ -61,7 +61,7 @@ Now when the payment service receives a MQTT message with the above mentioned to
     }
 
 ## Step 3: Completing the data for checkout
-Now the basic order data is written into our database, but the payment service needs addtional information from the customer that are required for checkout and invoicing:
+Now the basic order data is written into our database, but the _Payment-Service_ needs addtional information from the customer that are required for checkout and invoicing:
 
 * Order-ID (to match the additional information with the existing order id in the database)
 * Forename
@@ -95,7 +95,7 @@ The start page provides a form that lets the customer submit his data:
 
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/homepage.png?raw=true)
 
-First the payment service checks if the order id that has been submitted has been paid already by..
+First the _Payment-Service_ checks if the order id that has been submitted has been paid already by..
 
 ..writing the query that contains the payment status using mysql.escape to prevent SQL injections
 
@@ -105,7 +105,7 @@ First the payment service checks if the order id that has been submitted has bee
 
       var query = db.query({sql: sqlquery})
 
-I used a simple if branch to define the behaviour of the payment service once the query has been executed:
+I used a simple if branch to define the behaviour of the _Payment-Service_ once the query has been executed:
 
     if(rows.status == 1){
      // order has been paid already
@@ -122,7 +122,7 @@ I used a simple if branch to define the behaviour of the payment service once th
 
 
 
-If the order **has been paid already** the payment service will render the start page and inform the customer about the already paid order.
+If the order **has been paid already** the _Payment-Service_ will render the start page and inform the customer about the already paid order.
 
 ![](https://raw.githubusercontent.com/fbwi-eah-jena/Payment-Service/master/images/paid.png)
 
@@ -192,7 +192,7 @@ Now that all data has been collected the overview page will give the customer an
 
 ## Implementing PayPal Express Checkout
 
-First the payment service must initialize the PayPal Express Checkout:
+First the _Payment-Service_ must initialize the PayPal Express Checkout:
 
     var paypal = Paypal.init(
      conf.account.paypal.user,
@@ -204,7 +204,7 @@ First the payment service must initialize the PayPal Express Checkout:
 
 Please check [this part of the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#paypal-api-configuration) for more information about the initialization.
 
-The payment service is using the paypal.pay function for the payment process. The function needs 5 parameters:
+The _Payment-Service_ is using the paypal.pay function for the payment process. The function needs 5 parameters:
 
  * invoice number (we use the order id as invoice number)
  * price (hard-coded to 5 EUR as the orderservice does not provide a price yet)
@@ -233,7 +233,7 @@ We get the first four parameters querying our database by
     var description = result[0].description;
     var currency = result[0].currency;
 
-Now the payment service can start the payment process:
+Now the _Payment-Service_ can start the payment process:
 
     paypal.pay(invoice, price, description, currency, true, function(err, url){
      if(err){...}
@@ -243,7 +243,7 @@ Now the payment service can start the payment process:
      }
     });
 
-Finally the payment service checks if the payment was successful or unsuccessful by..
+Finally the _Payment-Service_ checks if the payment was successful or unsuccessful by..
 
 .. parsing the URL that was provided by PayPal
 
@@ -267,7 +267,7 @@ Finally the payment service checks if the payment was successful or unsuccessful
      }
     };
 
-When the **payment was successful** the payment service..
+When the **payment was successful** the _Payment-Service_..
 
 .. writes a query that sets the status of corresponding order id to "1"
 
@@ -289,7 +289,7 @@ When the **payment was successful** the payment service..
 
     res.render('paymentsuccess');
 
-When the **payment was not successful** the payment service..
+When the **payment was not successful** the _Payment-Service_..
 
 .. renders the error page
 
