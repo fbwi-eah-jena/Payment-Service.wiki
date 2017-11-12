@@ -24,7 +24,7 @@ To create the required columns you can use this code:
 
 ## Preparing the Payment Service
 
-The Payment Service uses a .JSON config file to store the database name, the host adress, password and username. The config file is located in root folder of the Payment Service. Please alter this values depending on your database configuration:
+The _Payment-Service_ uses a .JSON config file to store the database name, the host adress, password and username. The config file is located in root folder of the Payment Service. Please alter this values depending on your database configuration:
 
     "paymentdb" : 
        {
@@ -35,6 +35,20 @@ The Payment Service uses a .JSON config file to store the database name, the hos
        }
 
 # PayPal API Configuration
+
+The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentials, the host adress, password and username. The config file is located in root folder of the Payment Service. Please alter this values before starting the _Payment-Service_.
+     
+    "paypal" :
+       {
+          "user" : "YOUR USERNAME" 
+          "pass" : "YOUR PASSWORD"
+          "signature" : "YOUR API KEY"
+          "returnurl" : "YOUR RETURN URL"
+          "cancelurl" : "YOUR CANCEL URL"
+       }
+
+You can find additional information about creating a PayPal business account for use with the _Payment-Service_ [here](https://github.com/totaljs/node-paypal-express-checkout/blob/master/readme.md#paypal-account)
+
 # Nodemailer Configuration
 # Starting the Application
 To start the Payment Service simply navigate into the root folder of the Payment Service and type this into your console:
