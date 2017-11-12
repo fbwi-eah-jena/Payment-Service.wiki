@@ -19,9 +19,19 @@ If Node.js is installed successfully it should look like this:
 ***
 
 ## MySQL Database
-# General Information
+### General Information
 We needed to set up a database in order to handle the data that is used during the payment process. As we already had experiences with MySQL databases we decided to use one. To simplify the installation of the MySQL database we used XAMPP. XAMPP has MySQL database already installed and provides an easy to use user interface that is called phpMyAdmin.
-# Installation
+
+### Install the MySQL npm module
+Navigate into the payment service root folder and type this into your console:
+
+`$ npm install mysql`
+
+The node package manager should now install express.
+
+If you need further information regarding the mqtt npm module please visit the [corresponding npm page](https://www.npmjs.com/package/mysql).
+
+### Installation
 1. Download the latest XAMPP installer for your operation system from https://www.apachefriends.org/de/index.html
 2. Install XAMPP using the previously downloaded installer by following the installation instructions
 # Starting the MySQL Database
@@ -37,7 +47,7 @@ We needed to set up a database in order to handle the data that is used during t
 
 [[images/wiki_004.PNG]]
 
-# Starting phpMyAdmin
+### Starting phpMyAdmin
 To start the user interface you need the ip address of the server the mysql database and the apache webserver are installed on. The user interface is used to configure your future databases. Implying the MySQL database is installed on your local machine you simply need to follow this url: http://localhost/phpmyadmin/index.php
 
 If everything works fine you should see the phpMyAdmin user interface
