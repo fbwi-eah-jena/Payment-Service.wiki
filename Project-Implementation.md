@@ -1,6 +1,6 @@
 # Backend Implementation
 ## Step 1: Receiving MQTT messages with data
-The _Payment-Service_ gets data everytime a order has been accepted by the ordermanager by subscribing to the ordermanagers topic.
+The _Payment-Service_ gets data everytime a order has been accepted by the _Ordermanager_ by subscribing to the _Ordermanagers_ topic.
 
 `mqttClient.subscribe('order/accept');`
 
@@ -27,7 +27,7 @@ Now when the _Payment-Service_ receives a MQTT message with the above mentioned 
     var token jsondata.token; 
     var id = jsondata.orderId;
 
-    // this needs to be implemented by Prof. Brehm within the orderservice
+    // this needs to be implemented by Prof. Brehm within the _Orderservice_
     var id = jsondata.email;
 
 .. creates a SQL query to insert the data into our database
@@ -66,7 +66,7 @@ Now the basic order data is written into our database, but the _Payment-Service_
 * Order-ID (to match the additional information with the existing order id in the database)
 * Forename
 * Surname
-* Mail (this can be removed once Prof. Brehm implemented this in the orderservice)
+* Mail (this can be removed once Prof. Brehm implemented this in the _Orderservice_)
 * Street
 * City
 * Citycode
@@ -168,8 +168,8 @@ Now that all data has been collected the overview page will give the customer an
     var orderid = url.parse(req.url, true).query.orderid;
     var name = url.parse(req.url, true).query.name; 
 
-    // this is hard coded as the mqtt message does not provide this information yet
-    // Prof. Brehm needs to add this to the orderservice
+    // this is hard coded as the MQTT message does not provide this information yet
+    // Prof. Brehm needs to add this to the _Orderservice_
     var juice = {name: 'Banenensaft', price: '2 EUR'};
     var puree = {name: 'Erdbeepüree', price: '2 EUR'};
     var pieces= {name: 'Banenenstücke', price: '1 EUR'};
@@ -207,7 +207,7 @@ Please check [this part of the documentation](https://github.com/fbwi-eah-jena/P
 The _Payment-Service_ is using the paypal.pay function for the payment process. The function needs 5 parameters:
 
  * invoice number (we use the order id as invoice number)
- * price (hard-coded to 5 EUR as the orderservice does not provide a price yet)
+ * price (hard-coded to 5 EUR as the _Orderservice_ does not provide a price yet)
  * description
  * currency (is always EUR)
  * requireAddress ("requireAdress": true / false)
