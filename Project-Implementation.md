@@ -142,7 +142,7 @@ If you need further information regarding the url module please visit the [GitHu
 
 ## Editor
 # Backend Implementation
-## Step 1: Receiving MQTT messages 
+## Step 1: Receiving MQTT messages with data
 The payment service gets data everytime a order has been accepted by the ordermanager.
 
 First the application subscribes to MQTT messages the ordermanager publishes:
@@ -201,6 +201,21 @@ Now when we receive a MQTT message with the above mentioned topic we..
      if (err){...}
      else {...}
     }
+
+## Step 3: Completing the data for checkout
+Now the basic order data is written into our database, but the payment service needs addtional information from the customer that are required for checkout and invoicing:
+
+* Order-ID (to match the additional information with the existing order id in the database)
+* Forename
+* Surname
+* Mail (this can be removed once Prof. Brehm implemented this in the orderservice)
+* Street
+* City
+* Citycode
+
+
+
+
 
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
