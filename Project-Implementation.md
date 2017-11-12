@@ -2,7 +2,7 @@
 ## Step 1: Receiving MQTT messages with data
 The payment service gets data everytime a order has been accepted by the ordermanager.
 
-First the application subscribes to MQTT messages the ordermanager publishes:
+The payment service subscribes to MQTT messages the ordermanager publishes:
 
 `mqttClient.subscribe('order/accept');`
 
@@ -17,9 +17,9 @@ As the payment service may subscribe to more than one topic i used a if branch t
 
 ## Step 2: Processing the data & sending email
 
-Now when we receive a MQTT message with the above mentioned topic we..
+Now when the payment service receives a MQTT message with the above mentioned topic it..
 
-.. parse the data that came with the above mentioned MQTT message
+.. parses the data that came with the above mentioned MQTT message
 
     var jsondata = JSON.parse(message.toString());
     
@@ -29,11 +29,11 @@ Now when we receive a MQTT message with the above mentioned topic we..
     // this needs to be implemented by Prof. Brehm within the orderservice
     var id = jsondata.email;
 
-.. create a SQL query to insert the data into our database
+.. creates a SQL query to insert the data into our database
 
     var orderdata = {"id":null, "json":message.toString(), "status":0, "token":token, "orderid":id};
 
-.. query our database to insert the data while creating a new row for every order
+.. queries our database to insert the data while creating a new row for every order
 
     var db = msysql.createConnection({
      ...
@@ -44,7 +44,7 @@ Now when we receive a MQTT message with the above mentioned topic we..
      else {...}
     });
 
-.. and send out an email to the customer asking him to pay for the drink
+.. and sends out an email to the customer asking him to pay for the drink
 
     var transporter = nodemailer.createTransport({
      ...
