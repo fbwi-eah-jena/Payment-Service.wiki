@@ -1,6 +1,6 @@
 # Backend Implementation
 ## Step 1: Receiving MQTT messages with data
-The _Payment-Service_ gets data everytime a order has been accepted by the _Ordermanager_ by subscribing to the _Ordermanagers_ topic.
+The _Payment-Service_ gets data everytime a order has been accepted by subscribing to the _Ordermanagers_ topic:
 
 `mqttClient.subscribe('order/accept');`
 
