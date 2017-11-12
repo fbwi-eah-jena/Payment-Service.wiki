@@ -3,7 +3,7 @@ At the start of the project we analyzed which services our payment service needs
 ## Sub Systems
 ### Orderservice
 The Orderservice is the web-frontend for "fancy drink"-customers. 
-[[images/wiki_006.png]]
+[[overview.jpg]]
 ### Ordermanager
 ## Overall System
 # Project Goals
