@@ -24,7 +24,7 @@ To create the required columns you can use this code:
 
 ## Preparing the Payment Service
 
-The _Payment-Service_ uses a .JSON config file to store the database name, the host adress, password and username. The config file is located in root folder of the Payment Service. Please alter this values depending on your database configuration:
+The _Payment-Service_ uses a .JSON config file to store the database name, the host adress, password and username. The config file (configdb.json) is located in root folder of the _Payment-Service_. Please alter this values depending on your database configuration:
 
     "paymentdb" : 
        {
@@ -36,7 +36,7 @@ The _Payment-Service_ uses a .JSON config file to store the database name, the h
 
 # PayPal API Configuration
 
-The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentials, the host adress, password and username. The config file is located in root folder of the Payment Service. Please alter this values before starting the _Payment-Service_.
+The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentials. The config file (configdb.json) is located in root folder of the Payment Service. Please alter this values before starting the _Payment-Service_.
      
     "paypal" :
        {
