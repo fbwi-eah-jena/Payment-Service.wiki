@@ -84,6 +84,9 @@ Congratulations! You have successfully installed the MQTT broker for later use.
 For Windows: You can start the MQTT broker by starting the mosquito.exe which is located in the installation folder.
 
 If you need further information regarding MQTT please visit the [MQTT homepage](http://mqtt.org/)
+
+***
+
 ## Express
 ### What is Express?
 Express is a light-weight web application framework using the MCV architecture server-sided. Express is necessary to run the payment service.
@@ -96,6 +99,8 @@ Navigate into the payment service root folder and type this into your console:
 The node package manager should now install express.
 
 If you need further information regarding express please visit the [Express Homepage](http://expressjs.com/de/) or the [GitHub documentation](https://github.com/expressjs/express/)
+
+***
 
 ## Other dependencies
 There are some npm modules that need to be installed in order to run the payment service. Please install all all modules listed here: 
@@ -112,6 +117,7 @@ The node package manager should now install express.
 If you need further information regarding express please visit the [Nodemailer Homepage](https://nodemailer.com/about/).
 
 ***
+
 ## Editor
 # Backend Implementation
 ## Getting the data
