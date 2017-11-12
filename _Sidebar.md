@@ -8,3 +8,6 @@
 * [Node.JS](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#nodejs)
 * [MySQL Database](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#mysql-database)
 * [MQTT](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#mqtt)
+* [Express](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#express)
+* [Other dependencies](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#other-dependencies)
+ ### [Backend Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#backend-implementation)
