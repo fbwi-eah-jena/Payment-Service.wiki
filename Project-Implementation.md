@@ -227,8 +227,24 @@ First we check if the order id that has been submitted has been paid already by.
 
       var query = db.query({sql: sqlquery})
 
+I used a simple if branch to define the behaviour of the payment service once the query has been executed:
 
+    if(rows.status == 1){
+     // order has been paid already
+     ...
+    }
+    if(rows.status == 0){
+     // order is ready to be paid
+     ...
+    }
+    else{
+     // order has not been found
+     ...
+     }
 
+If data order been paid already the payment service will render the start page and inform the customer about the already paid order.
+
+If the data has not been paid yet the data 
 The data is then..
 
 .. parsed
