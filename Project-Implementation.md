@@ -121,11 +121,22 @@ The url module is responsible for parsing urls within the payment service.
 
 To install the url module, navigate into the payment service root folder and type this into your console:
 
-`npm install url´
+´$ npm install url´
 
 The node package manager should now install the url module.
 
 If you need further information regarding the url module please visit the [corresponding npm page](https://www.npmjs.com/package/url).
+
+### Installing the paypal-express-checkout module
+The paypal-express-checkout module is responsible for the paypal payment process.
+
+To install the url module, navigate into the payment service root folder and type this into your console:
+
+´$ npm install paypal-express-checkout´
+
+The node package manager should now install the paypal-express-checkout module
+
+If you need further information regarding the url module please visit the [GitHub documentation](https://github.com/totaljs/node-paypal-express-checkout).
 ***
 
 ## Editor
