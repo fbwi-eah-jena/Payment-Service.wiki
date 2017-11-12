@@ -217,7 +217,7 @@ Now the basic order data is written into our database, but the payment service n
 
 This HTML form submits the customer data via GET request to our HTTP server.
 
-First we check if the order id that has been submitted has been paid already by..
+First the payment service checks if the order id that has been submitted has been paid already by..
 
 ..writing the query that contains the payment status using mysql.escape to prevent SQL injections
 
@@ -244,8 +244,9 @@ I used a simple if branch to define the behaviour of the payment service once th
 
 If data order been paid already the payment service will render the start page and inform the customer about the already paid order.
 
-If the data has not been paid yet the data 
-The data is then..
+![](https://raw.githubusercontent.com/fbwi-eah-jena/Payment-Service/master/images/paid.png)
+
+If the data has not been paid yet the data is
 
 .. parsed
 
