@@ -142,7 +142,7 @@ If the order **has not been paid** the data is
 
 ## Step 4: Providing data for the overview page
 
-Now that all data has been collected the overview page will give the customer an overview about his order. To provide the overview the backend needs to push the data into the view engine by..
+Now that all data has been collected the overview page will give the customer an overview about his order. To provide the overview page the backend needs to push the data into the view engine by..
 
 .. writing the data into variables
 
@@ -172,8 +172,19 @@ Now that all data has been collected the overview page will give the customer an
 
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overviewpage.png?raw=true)
 
-## Implementing Paypal Express Checkout
+## Implementing PayPal Express Checkout
 
+First the payment service must initialize the PayPal Express Checkout:
+
+    var paypal = Paypal.init(
+     conf.account.paypal.user,
+     conf.account.paypal.pass,
+     conf.account.paypal.signature,
+     conf.account.paypal.returnurl,
+     conf.account.paypal.cancelurl,
+     true);
+
+Please check [this part of the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service) for more information about the initialization.
 ## Implementation Braintree Payments
 # Frontend Implementation
 ## Styleguide
