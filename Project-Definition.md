@@ -5,8 +5,8 @@ At the start of the project we analyzed which services our _Payment-Service_ nee
 The _Orderservice_ is the web-frontend for "fancy drink"-customers. The customer is able the arrange his own individual drink by choosing different ingredients (e.g. orange juice, currant puree & banana pieces).
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/orderservice.png?raw=true)
 The _Payment-Service_ does rely on the _Orderservice_ because..
-* our service needs to know which price to invoice and this depends on chosen ingredients
-* our service needs to get the customers e-mail adress in order to send the link to the payment-service
+* our service must know which price to invoice and this depends on chosen ingredients
+* our service must get the customers e-mail adress in order to send the link to the payment-service
 
 For more information about the _Orderservice_ please visit the _Orderservice_ documentation.
 ### Ordermanager
