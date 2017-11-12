@@ -27,7 +27,7 @@ Now when the _Payment-Service_ receives a MQTT message with the above mentioned 
     var token jsondata.token; 
     var id = jsondata.orderId;
 
-    // this needs to be implemented by Prof. Brehm within the _Orderservice_
+    // this needs to be implemented by Prof. Brehm within the Orderservice
     var id = jsondata.email;
 
 .. creates a SQL query to insert the data into our database:
