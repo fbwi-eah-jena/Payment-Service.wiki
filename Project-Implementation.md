@@ -31,7 +31,7 @@ The node package manager should now install express.
 
 If you need further information regarding the mqtt npm module please visit the [corresponding npm page](https://www.npmjs.com/package/mysql).
 
-### Installation
+### XAMPP & MySQL Database Installation
 1. Download the latest XAMPP installer for your operation system from https://www.apachefriends.org/de/index.html
 2. Install XAMPP using the previously downloaded installer by following the installation instructions
 # Starting the MySQL Database
