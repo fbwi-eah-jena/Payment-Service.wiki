@@ -73,6 +73,26 @@ Now the basic order data is written into our database, but the payment service n
 * City
 * Citycode
 
+The start page is rendered once the router receives a GET request with one of the following URLs:
+
+http://localhost:3001/
+
+    router.get('/', function(req, res, next) {
+     res.render('start', ...)
+    }
+
+http://localhost:3001/start
+
+    router.get('/start', function(req, res, next) {
+     res.render('start', ...)
+    }
+
+http://localhost:3001/loremipsum
+
+    router.get('*', function(req, res, next) {
+     res.render('start', ...)
+    }
+
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/homepage.png?raw=true)
 
 This HTML form submits the customer data via GET request to our HTTP server.
