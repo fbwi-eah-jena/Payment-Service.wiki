@@ -51,13 +51,13 @@ Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Ser
 # Project Goals
 
 ## Customer related goals
-* Goal C1: The customer must be capable of paying for his drink(s)
-* Goal C2: The customer must receive a link after he ordered a drink that gets him to the payment service
-* Goal C3: The customer must know if his payment was successfull or unsuccessfull
+* **Goal C1:** The customer must be capable of paying for his drink(s)
+* **Goal C2:** The customer must receive a link after he ordered a drink that gets him to the payment service
+* **Goal C3:** The customer must know if his payment was successfull or unsuccessfull
 
 ## Service related goals
-* Goal S1: The payment services needs to know when a new order has been accepted
-* Goal S2: Other services need to know when an order has been paid
+* **Goal S1:** The payment services needs to know when a new order has been accepted
+* **Goal S2:** Other services need to know when an order has been paid
 
 ## General goals
 * Goal G1: The payment service must track which orders have been paid or not paid
