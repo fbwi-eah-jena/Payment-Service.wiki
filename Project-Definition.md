@@ -12,7 +12,7 @@ For more information about the _Orderservice_ please visit the _Orderservice_ do
 ### Ordermanager
 The _Ordermanager_ receives the customer orders from the _Orderservice_, writes the order data into its own database and sends back a order-id.
 The paymentservice does rely on the _Ordermanager_ because..
-* our services uses the order-id which was created by the _Ordermanager_ to fill its own database
+* our service uses the order-id which is created by the _Ordermanager_ to fill its own database
 
 For more information about the _Ordermanager_ please visit the orderservice documentation.
 ## Overall System
