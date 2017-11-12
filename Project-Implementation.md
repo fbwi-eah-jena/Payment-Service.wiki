@@ -54,8 +54,11 @@ MQTT is a connectivity protocol for machine-to-machine or IoT communication that
 
 [[images/wiki_006.png]]
 
-### Installing MQTT
-1. Download the latest Mosquitto Installer for your operation system from [MQTT homepage](http://mqtt.org/)
+### Installing the MQTT-Broker (Mosquitto)
+
+There are several (online hosted MQTT-Broker](https://www.cloudmqtt.com/) but we decided to host our own. To do so wie decided to use Mosquitto as MQTT Broker.
+
+1. Download the latest Mosquitto Installer for your operation system from the [Mosquitto homepage](https://mosquitto.org/)
 2. Install MQTT using the previously downloaded installer by following the installation instructions. **Notice that you need additional files to run the MQTT broker which can be downloaded following the links that are provided during the installation**
 
 Congratulations! You have successfully installed the MQTT broker for later use.
