@@ -280,7 +280,35 @@ If the order **has not been paid** the data is
      elese {...}   
     };
 
+## Step 4: Providing data for the overview page
 
+Now that all data has been collected the overview page will give the customer an overview about his order. To provide the overview the backend needs to push the data into the view engine by..
+
+.. writing the data into variables (this is hard-coded as the MQTT message from the orderservice does not provide this information yet)
+
+    // this variables have been defined above
+    var orderid = url.parse(req.url, true).query.orderid;
+    var name = url.parse(req.url, true).query.name; 
+
+    // this is hard coded as the mqtt message does not provide this information yet
+    // Prof. Brehm needs to add this to the orderservice
+    var juice = {name: 'Banenensaft', price: '2 EUR'};
+    var puree = {name: 'Erdbeepüree', price: '2 EUR'};
+    var pieces= {name: 'Banenenstücke', price: '1 EUR'};
+
+.. pass the variables into the render function
+
+    res.render('payment', {
+     id: orderid,
+     firstname: firstname,
+     pricetotal: rows.price,
+     pricejuice: juice.price,
+     pricepuree: puree.price,
+     pricepieces: pieces.price,
+     juice: juice.name,
+     puree: puree.name,
+     pieces: pieces.name
+    });
 
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
