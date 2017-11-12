@@ -67,6 +67,8 @@ The _Payment-Service_ uses a .JSON config file to store the credentials of your 
 
 You can find additional information about the nodemailer configuration for use with the _Payment-Service_ [here](https://nodemailer.com/about/).
 
+**Keep in mind that Nodemailer only works with SMTP. POP3 or IMAP are NOT supported.**
+
 # Starting the Application
 To start the Payment Service simply navigate into the root folder of the Payment Service and type this into your console:
 
