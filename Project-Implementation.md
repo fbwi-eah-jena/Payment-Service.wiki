@@ -142,7 +142,7 @@ If you need further information regarding the url module please visit the [GitHu
 
 ## Editor
 # Backend Implementation
-## Getting the data
+## Step 1: Receiving MQTT messages 
 The payment service gets data everytime a order has been accepted by the ordermanager.
 
 First the application subscribes to MQTT messages the ordermanager publishes:
@@ -154,8 +154,11 @@ As the payment service may subscribe to more than one topic i used a if branch t
     mqttClient.on('message', (topic, message) => {
      ...
      if(topic == "order/accept"){
+      // Step 2
      };
     };
+
+## Step 2: Processing the data & sending email
 
 Now when we receive a MQTT message with the above mentioned topic we..
 
