@@ -242,11 +242,11 @@ I used a simple if branch to define the behaviour of the payment service once th
      ...
      }
 
-If data order been paid already the payment service will render the start page and inform the customer about the already paid order.
+If the order **has been paid already** the payment service will render the start page and inform the customer about the already paid order.
 
 ![](https://raw.githubusercontent.com/fbwi-eah-jena/Payment-Service/master/images/paid.png)
 
-If the data has not been paid yet the data is
+If the order **has not been paid** the data is
 
 .. parsed
 
