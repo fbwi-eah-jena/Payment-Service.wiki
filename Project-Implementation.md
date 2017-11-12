@@ -249,9 +249,9 @@ Finally the payment service checks if the payment was successful or unsuccessful
      }
     };
 
-When the payment was successful the payment service..
+When the **payment was successful** the payment service..
 
-.. sets the status of corresponding order id to "1" using a SQL query
+.. writes a query that sets the status of corresponding order id to "1"
 
     sqlquery = 'UPDATE orders SET status = 1 WHERE orderid = ' + mysql.escape(invoiceNumber);
 
@@ -271,8 +271,11 @@ When the payment was successful the payment service..
 
     res.render('paymentsuccess');
 
-    
+When the **payment was not successful** the payment service..
 
+.. renders the error page
+
+    res.render('paymentfail');
 
 ## Implementation Braintree Payments
 # Frontend Implementation
