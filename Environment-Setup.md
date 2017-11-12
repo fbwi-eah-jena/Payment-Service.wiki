@@ -85,8 +85,6 @@ For Windows: You can start the MQTT broker by starting the mosquito.exe which is
 
 If you need further information regarding MQTT please visit the [MQTT homepage](http://mqtt.org/)
 
-***
-
 ## Express
 ### What is Express?
 Express is a light-weight web application framework using the MCV architecture server-sided. Express is necessary to run the payment service.
