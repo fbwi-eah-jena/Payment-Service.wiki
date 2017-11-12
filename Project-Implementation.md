@@ -20,7 +20,7 @@ As the _Payment-Service_ may subscribe to more than one topic it uses a if branc
 
 Now when the _Payment-Service_ receives a MQTT message with the above mentioned topic it..
 
-.. parses the data that came with the above mentioned MQTT message
+.. parses the data that came with the above mentioned MQTT message:
 
     var jsondata = JSON.parse(message.toString());
     
@@ -30,11 +30,11 @@ Now when the _Payment-Service_ receives a MQTT message with the above mentioned 
     // this needs to be implemented by Prof. Brehm within the _Orderservice_
     var id = jsondata.email;
 
-.. creates a SQL query to insert the data into our database
+.. creates a SQL query to insert the data into our database:
 
     var orderdata = {"id":null, "json":message.toString(), "status":0, "token":token, "orderid":id};
 
-.. queries the database to insert the data while creating a new row for every order
+.. queries the database to insert the data while creating a new row for every order:
 
     var db = msysql.createConnection({
      ...
@@ -45,7 +45,7 @@ Now when the _Payment-Service_ receives a MQTT message with the above mentioned 
      else {...}
     });
 
-.. and sends out an email to the customer asking him to pay for the drink
+.. and sends out an email to the customer asking him to pay for the drink:
 
     var transporter = nodemailer.createTransport({
      ...
@@ -97,11 +97,11 @@ The start page provides a form that lets the customer submit his data:
 
 First the _Payment-Service_ checks if the order id that has been submitted has been paid already by..
 
-..writing the query that contains the payment status using mysql.escape to prevent SQL injections
+..writing the query that contains the payment status using mysql.escape to prevent SQL injections:
 
     var sqlquery = "SELECT price, status, json FROM orders WHERE orderid = " + mysql.escape(sqlorderid);
 
-.. executing the query on our database
+.. executing the query on our database:
 
       var query = db.query({sql: sqlquery})
 
@@ -130,7 +130,7 @@ If the order **has been paid already** the _Payment-Service_ will render the sta
 
 If the order **has not been paid** the data is
 
-.. parsed
+.. parsed:
 
     var orderid = url.parse(req.url, true).query.orderid;
     var name = url.parse(req.url, true).query.name;
@@ -141,7 +141,7 @@ If the order **has not been paid** the data is
     var city = url.parse(req.url, true).query.city;
     var citycode = url.parse(req.url, true).query.citycode;
 
-.. written into a SQL query
+.. written into a SQL query:
 
     var sqlquerydata = "UPDATE orders SET " +
      "firstname = " + mysql.escape(firstname) + ", "+
@@ -151,7 +151,7 @@ If the order **has not been paid** the data is
      "citycode = " + mysql.escape(citycode) +
      " WHERE orderid = " + mysql.escape(sqlorderid);
 
-.. and pushed to the database
+.. and pushed to the database:
 
     db.query(sqlquerydata, function(err, result){
      if(err) {...}
@@ -162,7 +162,7 @@ If the order **has not been paid** the data is
 
 Now that all data has been collected the overview page will give the customer an overview about his order. To provide the overview page the backend needs to push the data into the view engine by..
 
-.. writing the data into variables
+.. writing the data into variables:
 
     // this variables have been defined above
     var orderid = url.parse(req.url, true).query.orderid;
@@ -174,7 +174,7 @@ Now that all data has been collected the overview page will give the customer an
     var puree = {name: 'Erdbeepüree', price: '2 EUR'};
     var pieces= {name: 'Banenenstücke', price: '1 EUR'};
 
-.. pass the variables into the render function
+.. pass the variables into the render function:
 
     res.render('payment', {
      id: orderid,
@@ -214,17 +214,17 @@ The _Payment-Service_ is using the paypal.pay function for the payment process. 
 
 We get the first four parameters querying our database by
 
-.. writing a sql query that uses mysql.escape to prevent SQL injections
+.. writing a sql query that uses mysql.escape to prevent SQL injections:
 
     var sqlquery = "SELECT price, currency, description FROM orders WHERE orderid = " + mysql.escape(sqlorderid);
 
-.. executing the query on our database
+.. executing the query on our database:
 
     db.query(sqlquery, function (err, result){
     if(err){...}
     else{...}
 
-.. and writing them into variables
+.. and writing them into variables:
 
     // this variable has been defined before
     var invoice = orderid.id;
@@ -245,12 +245,12 @@ Now the _Payment-Service_ can start the payment process:
 
 Finally the _Payment-Service_ checks if the payment was successful or unsuccessful by..
 
-.. parsing the URL that was provided by PayPal
+.. parsing the URL that was provided by PayPal:
 
     var token = url.parse(req.url, true).query.token;
     var payerid = url.parse(req.url, true).query.PayerID;
 
-.. using the paypal.detail function with the both variables above as parameters
+.. using the paypal.detail function with the both variables above as parameters:
 
     paypal.detail(token, payerid, function(err, data, invoiceNumber, price){
      if(err){...}
@@ -269,29 +269,29 @@ Finally the _Payment-Service_ checks if the payment was successful or unsuccessf
 
 When the **payment was successful** the _Payment-Service_..
 
-.. writes a query that sets the status of corresponding order id to "1"
+.. writes a query that sets the status of corresponding order id to "1":
 
     sqlquery = 'UPDATE orders SET status = 1 WHERE orderid = ' + mysql.escape(invoiceNumber);
 
-.. executes the query on the database
+.. executes the query on the database:
 
     db.query(sqlquery, function(err, result){
      if(err){...}
      else{...}
     });
     
-.. publishes a MQTT message with the topic "payment/done" and the orderid as data
+.. publishes a MQTT message with the topic "payment/done" and the orderid as data:
 
     const mqttClient = mqtt.connect(conf.mqttbroker);
     mqttClient.publish("payment/done", invoiceNumber);
 
-.. renders the success page
+.. renders the success page:
 
     res.render('paymentsuccess');
 
 When the **payment was not successful** the _Payment-Service_..
 
-.. renders the error page
+.. renders the error page:
 
     res.render('paymentfail');
 
