@@ -1,10 +1,10 @@
 # Initial Analysis
-At the start of the project we analyzed which services our payment service needs to rely on. After checking the existing source code (especially the parts where MQTT was used) we figured out dependencies between our service, the ordermanager and the orderservice.
+At the start of the project we analyzed which services our _Payment-Service_ needs to rely on. After checking the existing source code (especially the parts where MQTT was used) we figured out dependencies between our service, the ordermanager and the orderservice.
 ## Sub Systems
 ### Orderservice
 The Orderservice is the web-frontend for "fancy drink"-customers. The customer is able the arrange his own individual drink by choosing different ingredients (e.g. orange juice, currant puree & banana pieces).
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/orderservice.png?raw=true)
-The payment service does rely on the orderservice because..
+The _Payment-Service_ does rely on the orderservice because..
 * our service needs to know which price to invoice and this depends on chosen ingredients
 * our service needs to get the customers e-mail adress in order to send the link to the payment-service
 
@@ -38,28 +38,29 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 * The ordermanager has its own database (i40_orders)
 ### Payment-Service
-* The payment service publishes MQTT messages with the topic "payment/done" once the payment for a specific order-id was successfull
+* The _Payment-Service_ publishes MQTT messages with the topic "payment/done" once the payment for a specific order-id was successfull
 
 `mqttClient.publish("payment/done", invoiceNumber);`
-* The payment services subcribes to MQTT messages with the topic "order/accept#" which are published by the ordermanager
+* The _Payment-Service_ subcribes to MQTT messages with the topic "order/accept#" which are published by the ordermanager
 
 `mqttClient.subscribe('order/accept');`
  
-* The payment service has its own database (paymentdb)
+* The _Payment-Service_ has its own database (paymentdb)
 
 Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation) if you need further information
 # Project Goals
 
 ## Customer related goals
 * **Goal C1:** The customer must be capable of paying for his drink(s)
-* **Goal C2:** The customer must receive a link after he ordered a drink that gets him to the payment service
+* **Goal C2:** The customer must receive a link after he ordered a drink that gets him to the _Payment-Service_
 * **Goal C3:** The customer must know if his payment was successfull or unsuccessfull
+* **Goal C3:** The customer wants a suitable design of the Payment-Service
 
 ## Service related goals
-* **Goal S1:** The payment services needs to know when a new order has been accepted
+* **Goal S1:** The _Payment-Service_ needs to know when a new order has been accepted
 * **Goal S2:** Other services need to know when an order has been paid
 
 ## General goals
-* **Goal G1:** The payment service must track which orders have been paid or not paid
-* **Goal G2:** the payment service must store customer data for the checkout process 
-* **Goal G3:** The payment service must store customer data for legal reasons
+* **Goal G1:** The _Payment-Service_ must track which orders have been paid or not paid
+* **Goal G2:** the _Payment-Service_ must store customer data for the checkout process 
+* **Goal G3:** The _Payment-Service_ must store customer data for legal reasons
