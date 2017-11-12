@@ -186,7 +186,7 @@ First the payment service must initialize the PayPal Express Checkout:
 
 Please check [this part of the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#paypal-api-configuration) for more information about the initialization.
 
-Now we are using the paypal.pay function to actually start the payment process. The function needs 5 parameters:
+The payment service is using the paypal.pay function for the payment process. The function needs 5 parameters:
 
  * invoice number (we use the order id as invoice number)
  * price (hard-coded to 5 EUR as the orderservice does not provide a price yet)
@@ -214,6 +214,16 @@ We get the first four parameters querying our database by
     var price = result[0].price;
     var description = result[0].description;
     var currency = result[0].currency;
+
+Now the payment service can start the payment process:
+
+    paypal.pay(invoice, price, description, currency, true, function(err, url){
+     if(err){...}
+     else{
+      // this will redirect to either "returnurl" or "cancelurl" (see Paypal.init)
+      res.redirect(url)
+     }
+    });
 
 ## Implementation Braintree Payments
 # Frontend Implementation
