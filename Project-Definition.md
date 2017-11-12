@@ -2,12 +2,15 @@
 At the start of the project we analyzed which services our payment service needs to rely on. After checking the existing source code we figured out the dependencies between our service, the ordermanager and the orderservice.
 ## Sub Systems
 ### Orderservice
-The Orderservice is the web-frontend for "fancy drink"-customers. The customer is able the arrange his own individual drink by choosing different ingredients (e.g. orange juice, currant puree & banana pieces)
+The Orderservice is the web-frontend for "fancy drink"-customers. The customer is able the arrange his own individual drink by choosing different ingredients (e.g. orange juice, currant puree & banana pieces).
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/orderservice.png?raw=true)
 The payment service does rely on the orderservice because..
 * our service needs to know which price to invoice and this depends on chosen ingredients
 * our service needs to get the customers e-mail adress in order to send the link to the payment-service
 ### Ordermanager
+The Ordermanager receives the customer orders from the orderservice, writes the order data into its own database and sends back a order-id.
+The paymentservice does rely on the ordermanager because..
+* our services uses the order-id which was created by the ordermanager to fill its own database
 ## Overall System
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overview.jpg?raw=true)
 # Project Goals
