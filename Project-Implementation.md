@@ -87,7 +87,7 @@ http://localhost:3001/start
      res.render('start', ...)
     }
 
-http://localhost:3001/loremipsum
+http://localhost:3001/anyurl
 
     router.get('*', function(req, res, next) {
      res.render('start', ...)
