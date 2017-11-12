@@ -37,5 +37,7 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 `mqttClient.subscribe('order/accept');`
  
-Please see [https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation](this part of the documentation) if you need further information
+Please see [https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation](this part of the documentation) 
+
+if you need further information
 # Project Goals
