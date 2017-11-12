@@ -154,9 +154,36 @@ As the payment service may subscribe to more than one topic i used a if branch t
     mqttClient.on('message', (topic, message) => {
      ...
      if(topic == "order/accept"){
-     }
-    }
+     };
+    };
 
+Now when we receive a MQTT message with the above mentioned topic we..
+
+.. parse the data that came with the above mentioned MQTT message
+
+    var jsondata = JSON.parse(message.toString());
+    
+    var token jsondata.token; 
+    var id = jsondata.orderId;
+
+    // this needs to be implemented by Prof. Brehm within the orderservice
+    var id = jsondata.email;
+
+.. create a SQL query to insert the data into our database
+
+    var orderdata = {"id":null, "json":message.toString(), "status":0, "token":token, "orderid":id};
+
+.. and query our database
+
+    db.query('INSERT INTO orders SET?', orderdata, function(err, result){
+     if (err){
+      throw err;
+      console.log("--- SOMETHING WENT TERRIBLE WRONG")
+     }
+     else{
+      console.log("--- DATA PUSHED TO DATABASE");
+     }
+    });
 
 
 ## Implementation PayPal Express Checkout
