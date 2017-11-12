@@ -73,7 +73,7 @@ Now the basic order data is written into our database, but the payment service n
 * City
 * Citycode
 
-The start page is rendered once the router receives a GET request with one of the following URLs:
+The start page is rendered once the router receives one of the following GET requests:
 
 http://localhost:3001/
 
