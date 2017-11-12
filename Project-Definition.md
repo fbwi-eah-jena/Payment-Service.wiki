@@ -14,11 +14,11 @@ The _Ordermanager_ receives the customer orders from the _Orderservice_, writes 
 The paymentservice does rely on the _Ordermanager_ because..
 * our service uses the order-id which is created by the _Ordermanager_ to fill its own database
 
-For more information about the _Ordermanager_ please visit the orderservice documentation.
+For more information about the _Ordermanager_ please visit the [_Orderservice_ documentation](https://github.com/fbwi-eah-jena/i4.0-demo/wiki).
 ## Overall System
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/overview.jpg?raw=true)
 
-This picture shows all services that are communicating with eachother via MQTT. To learn more about MQTT please [check the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#mqtt).
+This picture shows all services that are communicating with eachother via MQTT. To learn more about MQTT please [check the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#mqtt).
 ### Orderservice
 * The _Orderservice_ publishes an MQTT message with the topic "order/new" everytime a order is triggered
 
