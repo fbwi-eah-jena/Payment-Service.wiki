@@ -25,7 +25,7 @@ This picture shows all services that are communicating with eachother via MQTT. 
 
 *The orderservice has no database
 ### Ordermanager
-* The ordermanager publishes a MQTT messages with the topic "order/accept/#" once it wrote down the order data into the database
+* The ordermanager publishes a MQTT messages with the topic "order/accept/#" once it wrote down the order data into the database that contains the order-id
 
 `mqttClient.publish("order/accept", ...);`
 * The ordermanager subscribes to MQTT messages with the topic "order/new" which are published by the orderservice
