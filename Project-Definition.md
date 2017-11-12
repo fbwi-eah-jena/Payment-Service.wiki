@@ -20,12 +20,19 @@ This picture shows all services that are communicating with eachother via MQTT. 
 `mqttClient.publish("order/new",data);`
 * The orderservice subscribes to MQTT messages with the topic "order/accept/#" which are published by the ordermanager
 
-`mqttClient.subscribe('order/accept/#')`
+`mqttClient.subscribe('order/accept/#');`
 ### Ordermanager
 * The ordermanager publishes a MQTT messages with the topic "order/accept/#" once it wrote down the order data into the database
 
-`mqttClient.publish("order/accept", ...)`
+`mqttClient.publish("order/accept", ...);`
 * The ordermanager subscribes to MQTT messages with the topic "order/new" which are published by the orderservice
 
-`mqttClient.subscribe('order/#')`
+`mqttClient.subscribe('order/#');`
+
+### Payment-Service
+* The payment service publishes MQTT messages with the topic "payment/done" once the payment for a specific order-id was successfull
+`mqttClient.publish("payment/done", invoiceNumber);`
+* The payment services subcribes to MQTT messages with the topic "order/accept#" which are published by the ordermanager
+`mqttClient.subscribe('order/accept');`
+ 
 # Project Goals
