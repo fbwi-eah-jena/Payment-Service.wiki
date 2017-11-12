@@ -217,6 +217,18 @@ Now the basic order data is written into our database, but the payment service n
 
 This HTML form submits the customer data via GET request to our HTTP server.
 
+First we check if the order id that has been submitted has been paid already by..
+
+..writing the query that contains the payment status using mysql.escape to prevent SQL injections
+
+    var sqlquery = "SELECT price, status, json FROM orders WHERE orderid = " + mysql.escape(sqlorderid);
+
+.. executing the query on our database
+
+      var query = db.query({sql: sqlquery})
+
+
+
 The data is then..
 
 .. parsed
@@ -246,6 +258,8 @@ The data is then..
      if(err) {...}
      elese {...}   
     };
+
+
 
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
