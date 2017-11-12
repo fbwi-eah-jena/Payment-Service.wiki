@@ -51,6 +51,11 @@ Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Ser
 * The customer must receive a link after he ordered a drink that gets him to the payment service
 * The customer must know if his payment was successfull or unsuccessfull
 
-## General goals
+## Service related goals
+* The payment services needs to know when a new order has been accepted
 * Other services need to know when an order has been paid
-* The payment service needs to track which orders have been paid or not paid
+
+## General goals
+* The payment service must track which orders have been paid or not paid
+* the payment service must store customer data for the checkout process
+* The payment service must store customer data for legal reasons
