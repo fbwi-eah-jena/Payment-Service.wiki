@@ -36,7 +36,7 @@ The _Payment-Service_ uses a .JSON config file to store the database name, the h
 
 # PayPal API Configuration
 
-The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentials. The config file (configdb.json) is located in root folder of the Payment Service. Please alter this values before starting the _Payment-Service_.
+The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentials. The config file (configdb.json) is located in root folder of the Payment Service. Please alter this values before starting the _Payment-Service_:
      
     "paypal" :
        {
@@ -47,9 +47,26 @@ The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentia
           "cancelurl" : "YOUR CANCEL URL"
        }
 
-You can find additional information about creating a PayPal business account for use with the _Payment-Service_ [here](https://github.com/totaljs/node-paypal-express-checkout/blob/master/readme.md#paypal-account)
+You can find additional information about creating a PayPal business account for use with the _Payment-Service_ [here](https://github.com/totaljs/node-paypal-express-checkout/blob/master/readme.md#paypal-account).
 
 # Nodemailer Configuration
+
+The _Payment-Service_ uses a .JSON config file to store the credentials of your SMTP server. The config file (configdb.json) is located in root folder of the Payment Service. Please alter this values before starting the _Payment-Service_:
+
+    "email" :
+       {
+          "host" : "YOUR HOST",
+          "port" : "YOUR PORT",
+          "secure" : true / false,
+          "auth" :
+          {
+             "user": "YOUR USERNAME",
+             "pass": "YOUR PASSWORD"
+          }
+       }
+
+You can find additional information about the nodemailer configuration for use with the _Payment-Service_ [here](https://nodemailer.com/about/).
+
 # Starting the Application
 To start the Payment Service simply navigate into the root folder of the Payment Service and type this into your console:
 
