@@ -114,8 +114,18 @@ To install nodemailer, navigate into the payment service root folder and type th
 
 The node package manager should now install express.
 
-If you need further information regarding express please visit the [Nodemailer Homepage](https://nodemailer.com/about/).
+If you need further information regarding nodemailer please visit the [Nodemailer Homepage](https://nodemailer.com/about/).
 
+### Installing the url module
+The url module is responsible for parsing urls within the payment service.
+
+To install the url module, navigate into the payment service root folder and type this into your console:
+
+`npm install url´
+
+The node package manager should now install the url module.
+
+If you need further information regarding the url module please visit the [corresponding npm page](https://www.npmjs.com/package/url).
 ***
 
 ## Editor
