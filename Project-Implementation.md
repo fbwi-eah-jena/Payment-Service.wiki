@@ -55,7 +55,7 @@ MQTT is a connectivity protocol for machine-to-machine or IoT communication that
 [[images/wiki_006.png]]
 
 ### Installing MQTT
-1. Download the latest Mosquitto Installer for your operation system from https://mosquitte.org/
+1. Download the latest Mosquitto Installer for your operation system from [MQTT homepage](http://mqtt.org/)
 2. Install MQTT using the previously downloaded installer by following the installation instructions. **Notice that you need additional files to run the MQTT broker which can be downloaded following the links that are provided during the installation**
 
 Congratulations! You have successfully installed the MQTT broker for later use.
@@ -63,7 +63,7 @@ Congratulations! You have successfully installed the MQTT broker for later use.
 ### Starting the MQTT Broker
 For Windows: You can start the MQTT broker by starting the mosquito.exe which is located in the installation folder.
 
-If you need further information regarding MQTT please visit the MQTT [homepage](http://mqtt.org/)
+If you need further information regarding MQTT please visit the [MQTT homepage](http://mqtt.org/)
 ## Express
 ### What is Express?
 Express is a light-weight web application framework using the MCV architecture server-sided. Express is necessary to run the payment service.
