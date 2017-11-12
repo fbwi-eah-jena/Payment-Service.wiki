@@ -269,7 +269,7 @@ When the payment was successful the payment service..
 
 .. renders the success page
 
-   res.render('paymentsuccess');
+    res.render('paymentsuccess');
 
     
 
