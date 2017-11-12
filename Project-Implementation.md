@@ -6,12 +6,15 @@ The payment service subscribes to MQTT messages the ordermanager publishes:
 
 `mqttClient.subscribe('order/accept');`
 
-As the payment service may subscribe to more than one topic i used a if branch to define the behaviour depending on the MQTT messages topic:
+As the payment service may subscribe to more than one topic it uses a if branch to define the behaviour depending on the MQTT messages topic:
 
     mqttClient.on('message', (topic, message) => {
      ...
      if(topic == "order/accept"){
       // Step 2
+     };
+     if(topic == "othertopic/#"{
+     // do something else
      };
     };
 
