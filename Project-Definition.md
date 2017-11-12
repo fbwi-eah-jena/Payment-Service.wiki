@@ -58,7 +58,7 @@ Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Ser
 
 ## Service related goals
 * **Goal S1:** The _Payment-Service_ needs to know when a new order has been accepted
-* **Goal S2:** Other services need to know when an order has been paid
+* **Goal S2:** Other services need to know when an order has successfully been paid
 
 ## General goals
 * **Goal G1:** The _Payment-Service_ must track which orders have been paid or not paid
