@@ -3,6 +3,10 @@
 * [Sub Systems](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Definition#sub-systems)
 * [Overall System](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Definition#overall-system)
 * [Project Goals](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Definition#project-goals)
+## Environment Setup
+ * [Node.JS](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Environment-Setup#nodejs)
+ *
+ *
 ## Project Implementation  
  ### [Environment Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#environment-setup)
 * [Node.JS](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#nodejs)
