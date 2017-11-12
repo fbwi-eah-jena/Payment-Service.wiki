@@ -184,7 +184,7 @@ First the payment service must initialize the PayPal Express Checkout:
      conf.account.paypal.cancelurl,
      true);
 
-Please check [this part of the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service) for more information about the initialization.
+Please check [this part of the documentation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#paypal-api-configuration) for more information about the initialization.
 ## Implementation Braintree Payments
 # Frontend Implementation
 ## Styleguide
