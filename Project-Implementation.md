@@ -221,8 +221,8 @@ The _Payment-Service_ gets the first four parameters querying our database by
 .. executing the query on our database:
 
     db.query(sqlquery, function (err, result){
-    if(err){...}
-    else{...}
+     if(err){...}
+     else{...}
 
 .. and writing them into variables:
 
