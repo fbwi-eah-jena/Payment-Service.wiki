@@ -173,18 +173,31 @@ Now when we receive a MQTT message with the above mentioned topic we..
 
     var orderdata = {"id":null, "json":message.toString(), "status":0, "token":token, "orderid":id};
 
-.. and query our database
+.. query our database to insert the data while creating a new row for every order
 
-    db.query('INSERT INTO orders SET?', orderdata, function(err, result){
-     if (err){
-      throw err;
-      console.log("--- SOMETHING WENT TERRIBLE WRONG")
-     }
-     else{
-      console.log("--- DATA PUSHED TO DATABASE");
-     }
+    var db = msysql.createConnection({
+     ...
     });
 
+    db.query('INSERT INTO orders SET?', orderdata, function(err, result){
+     if (err){...}
+     else {...}
+    });
+
+.. and send out an email to the customer asking him to pay for the drink
+
+    var transporter = nodemailer.createTransport({
+     ...
+    });
+
+    var mailoptions = {
+     ...
+    };
+
+    transporter.sendMail(mailoptions, function(err, info){
+     if (err){...}
+     else {...}
+    }
 
 ## Implementation PayPal Express Checkout
 ## Implementation Braintree Payments
