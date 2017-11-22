@@ -21,7 +21,7 @@
  * [Startpage](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Start-(View1))
  * [Overview and Payment Methods](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-(View-2))
  * [Payment Succesful](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-Success-(View-3))
- * [Payment Failed]
+ * [Payment Failed](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-Fail-(View-4))
 ## Starting the Payment-Service
  * [Database Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [PayPal API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
