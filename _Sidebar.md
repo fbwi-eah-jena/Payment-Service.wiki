@@ -17,8 +17,11 @@
  * Step 4: [Providing data for the overview page](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#step-4-providing-data-for-the-overview-page)
  * Step 5: [Implementing the PayPal Express Checkout](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#implementing-paypal-express-checkout)
  ### [Frontend Implementation]
- * [General Information](https://github.com/fbwi-eah-jena/Payment-Service/wiki/General-Information)
- * [Views]
+ * General Information (https://github.com/fbwi-eah-jena/Payment-Service/wiki/General-Information)
+ * Start (View 1)
+ * Payment (View 2)
+ * Payment Success (View 3)
+ * Payment Fail (View 4)
 ## Starting the Payment-Service
  * [Database Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [PayPal API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
