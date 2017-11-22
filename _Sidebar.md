@@ -20,7 +20,7 @@
  * [General Information](https://github.com/fbwi-eah-jena/Payment-Service/wiki/General-Information)
  * [Startpage](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Start-(View1))
  * [Overview and Payment Methods](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-(View-2))
- * [Payment Succesful]()
+ * [Payment Succesful](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-Success-(View-3))
  * [Payment Failed]
 ## Starting the Payment-Service
  * [Database Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
