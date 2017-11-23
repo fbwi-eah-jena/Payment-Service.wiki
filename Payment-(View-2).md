@@ -109,3 +109,5 @@ Furthermore, we added some select-elements for the expiry date of the credit car
 ```
 In order to finish the design of this view we had to solve one last issue. The selection of two different payment methods implies two different links for the further processing of the payment, too. One solution could have been to write a JavaScript, to change the link for further processing with an ‘if-then logic’. But we chose another solution.  Due to the fact, that we implemented two completely separate buttons, we could customize each of them freely. We simply appended the attribute ‘formaction’ to the button of the ‘show-me’ div (for the payment via credit card) and set the value to ‘/jakobsURL’. As soon as the user clicks on the button, he gets redirected to the URL for the credit card payment instead of the URL linked with PayPal.
 The result of the form for the credit card details you can see below.
+
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/Credit.PNG)
