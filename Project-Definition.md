@@ -53,14 +53,17 @@ Please see [Project Implementation](https://github.com/fbwi-eah-jena/Payment-Ser
 ## Customer related goals
 * **Goal C1:** The customer must be capable of paying for his drink(s)
 * **Goal C2:** The customer must receive a link after he ordered a drink that gets him to the _Payment-Service_
-* **Goal C3:** The customer must know if his payment was successfull or unsuccessfull
-* **Goal C3:** The customer wants a suitable design of the Payment-Service
+* **Goal C3:** The customer must be able to choose his preferred payment method (Visa or PayPal)
+* **Goal C4:** The customer must know if his payment was successful or unsuccessful
+* **Goal C5:** The customer wants a suitable design of the Payment-Service
 
 ## Service related goals
 * **Goal S1:** The _Payment-Service_ needs to know when a new order has been accepted
 * **Goal S2:** Other services need to know when an order has successfully been paid
+* **Goal S3:** The _Payment-Service_ must redirect the customer to PayPal/ his credit card provider depending on the selected method to finalize the payment
 
 ## General goals
 * **Goal G1:** The _Payment-Service_ must track which orders have been paid or not paid
-* **Goal G2:** the _Payment-Service_ must store customer data for the checkout process 
-* **Goal G3:** The _Payment-Service_ must store customer data for legal reasons
+* **Goal G2:** The _Payment-Service_ must inject the payment details into the database once the customer placed the order
+* **Goal G3:** the _Payment-Service_ must store customer data for the checkout process 
+* **Goal G4:** The _Payment-Service_ must store customer data for legal reasons
