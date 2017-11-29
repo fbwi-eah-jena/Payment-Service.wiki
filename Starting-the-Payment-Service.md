@@ -49,7 +49,7 @@ The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentia
 
 You can find additional information about creating a PayPal business account for use with the _Payment-Service_ [here](https://github.com/totaljs/node-paypal-express-checkout/blob/master/readme.md#paypal-account).
 
-# Braintree API Credentials
+# Braintree API Configuration
 
 First of all, you need to create a Braintree sandbox account. To create this account, you can use the following link. [Create Braintree sandbox account](https://sandbox.braintreegateway.com/login) 
 
