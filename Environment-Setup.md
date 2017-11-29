@@ -142,6 +142,7 @@ If you need further information regarding the url module please visit the [GitHu
 The braintree-express-checkout module is responsible for the credit card payment process.
 
 To install the url module, navigate into the payment service root folder and type this into your console:
+
 `$ npm install braintree`
 
 The node package manager should now install the braintree-express-checkout module
