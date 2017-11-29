@@ -294,9 +294,3 @@ When the **payment was not successful** the _Payment-Service_..
 .. renders the error page:
 
     res.render('paymentfail');
-
-## Implementation Braintree Payments
-# Frontend Implementation
-## Styleguide
-## Views
-## Responsive Web Design with Media Queries
