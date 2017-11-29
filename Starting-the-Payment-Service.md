@@ -53,18 +53,18 @@ You can find additional information about creating a PayPal business account for
 
 First of all, you need to create a Braintree sandbox account. To create this account, you can use the following link. [Create Braintree sandbox account](https://sandbox.braintreegateway.com/login) 
 
-Use the index.js file to store the Braintree API Credentials. The index file is located in the routes folder of the Payment Service. Please alter this values before starting the Payment-Service:
+Use the index.js file to store the Braintree API Credentials. The index file is located in the routes folder of the Payment Service. Please alter this values before starting the _Payment-Service_:
  
-`var braintree = require("braintree");`
+var braintree = require("braintree");
 
-`var gateway = braintree.connect({`
+var gateway = braintree.connect({
 
-   `environment: braintree.Environment.Sandbox,`
-   `merchantId: "useYourMerchantId",`
-   `publicKey: "useYourPublicKey",`
-   `privateKey: "useYourPrivateKey"`
+   environment: braintree.Environment.Sandbox,
+   merchantId: "useYourMerchantId",
+   publicKey: "useYourPublicKey",
+   privateKey: "useYourPrivateKey"
 
-`});`
+});
 
 MerchantID:
 You can find your merchantId, if you navigate to Account and then click on Merchant Account Info.
