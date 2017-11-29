@@ -58,10 +58,15 @@ Use the index.js file to store the Braintree API Credentials. The index file is 
 `var braintree = require("braintree");`
 
 `var gateway = braintree.connect({`
+
    `environment: braintree.Environment.Sandbox,`
+
    `merchantId: "useYourMerchantId",`
+
    `publicKey: "useYourPublicKey",`
+
    `privateKey: "useYourPrivateKey"`
+
 `});`
 
 MerchantID:
