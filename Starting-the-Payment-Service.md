@@ -49,6 +49,32 @@ The _Payment-Service_ uses a .JSON config file to store the PayPal API Credentia
 
 You can find additional information about creating a PayPal business account for use with the _Payment-Service_ [here](https://github.com/totaljs/node-paypal-express-checkout/blob/master/readme.md#paypal-account).
 
+# Braintree API Credentials
+
+First of all, you need to create a Braintree sandbox account. To create this account, you can use the following link. [Create Braintree sandbox account](https://sandbox.braintreegateway.com/login) 
+
+Use the index.js file to store the Braintree API Credentials. The index file is located in the routes folder of the Payment Service. Please alter this values before starting the Payment-Service:
+ 
+
+var braintree = require("braintree");
+
+var gateway = braintree.connect({
+  environment: braintree.Environment.Sandbox,
+  merchantId: "useYourMerchantId",
+  publicKey: "useYourPublicKey",
+  privateKey: "useYourPrivateKey"
+});
+MerchantID:
+You can find your merchantId, if you navigate to Account and then click on Merchant Account Info.
+
+Public Key:
+To find your Public Key navigate to Settings and then to API Keys. On the top of the page you can find your Public Key. If no API keys appear, click Generate New API Key.
+
+
+Private Key: 
+To find your Private Key navigate to Settings and then to API Keys. In the API Keys Section, click View under the Private Key Column
+
+
 # Nodemailer Configuration
 
 The _Payment-Service_ uses a .JSON config file to store the credentials of your SMTP server. The config file (configdb.json) is located in root folder of the Payment Service. Please alter this values before starting the _Payment-Service_:
