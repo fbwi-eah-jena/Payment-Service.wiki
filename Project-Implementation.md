@@ -300,7 +300,7 @@ When the **payment was not successful** the _Payment-Service_..
 
 The Braintree API supports VISA, MasterCard, MAESTRO and Discover. The following part of the documentation should show how the communication works and how it should be implemented. 
 
-![How it Works]( Payment-Service/images/Braintree_Howitworks.png )
+![How it Works](https://github.com/fbwi-eah-jena/Payment-Service/tree/master/images/Braintree_Howitworks.png)
  
 1.	The Web front end requests a client token from your server to initialize the client SDK (Software Development Kit)
 2.	Then the Server generates a client token and send it back to the client
