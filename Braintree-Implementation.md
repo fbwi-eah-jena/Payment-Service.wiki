@@ -36,14 +36,14 @@ With this line of code, you can set the payment method to Payment Method nonce.
 
 Create a transaction
 The next step is to create a transaction. The following code create a transaction with the payment methode nonce. 
-gateway.transaction.sale({
-  amount: "10.00",
-  paymentMethodNonce: nonceFromTheClient,
-  options: {
-    submitForSettlement: true
-  }
-}, function (err, result) {
-});
+    gateway.transaction.sale({
+      amount: "10.00",
+      paymentMethodNonce: nonceFromTheClient,
+      options: {
+        submitForSettlement: true
+      }
+    }, function (err, result) {
+       });
 
 In this example we set a fix price of 10 euros. The payment method is selected in the next line. The option subitForSettlement determines whether an authorized transaction is submitted for settlement. 
 
