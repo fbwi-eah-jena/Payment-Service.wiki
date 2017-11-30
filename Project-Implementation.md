@@ -382,7 +382,7 @@ The first part is self-explanatory. Here the variables are set. I get the inform
         cvv: code
     };
 
-In this part I tried to set the credit card parameters. In this example I have set a fix expiration Date but the card number and the CVV are variable. With this source code I tried to set the parameters for the credit card. 
+In this part I tried to set the credit card parameters. In this example I have set a fix expiration Date but the card number and the CVV are variable. 
  
     function sqlquery(callback){
         var sqlorderid = orderid.id;
