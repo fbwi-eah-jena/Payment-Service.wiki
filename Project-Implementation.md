@@ -294,3 +294,14 @@ When the **payment was not successful** the _Payment-Service_..
 .. renders the error page:
 
     res.render('paymentfail');
+
+## Step 6: Implementing Braintree Credit Card Checkout
+**How it Works**
+
+The Braintree API supports VISA, MasterCard, MAESTRO and Discover. The following part of the documentation should show how the communication works and how it should be implemented. 
+ 
+1.	The Web front end requests a client token from your server to initialize the client SDK (Software Development Kit)
+2.	Then the Server generates a client token and send it back to the client
+3.	If the Client SDK is initialized and all payment information are known, then the Braintree Server sends the information and returns a payment method nonce
+4.	Then you can send the payment method nonce to our server
+5.	Finally the server SDK create a transaction 
