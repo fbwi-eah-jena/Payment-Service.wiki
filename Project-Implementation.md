@@ -376,4 +376,29 @@ The source code will be executed if you click on the button with the VISA logo.
 
 The first part is self-explanatory. Here the variables are set. I get the information for the credit card number and the CVV also from the URL.
 
+    let creditCardParams = {
+        number: cardNo,
+        expirationDate: '06/2022',
+        cvv: code
+    };
+
+In this part I tried to set the credit card parameters. In this example I have set a fix expiration Date but the card number and the CVV are variable. With this source code I tried to set the parameters for the credit card. 
+ 
+    function sqlquery(callback){
+        var sqlorderid = orderid.id;
+        var sqlquery = "SELECT price, currency, description FROM orders WHERE orderid = " +    mysql.escape(sqlorderid);
+
+        db.query(sqlquery, function (err, result){
+          if(err){
+            res.render('error', { error: err });
+          };
+
+        callback(result);
+        var invoice = orderid.id;
+        var price = result[0].price;
+        var description = result[0].description;
+        var currency = result[0].currency;
+
+In this part I get the information from the mySQL-Database and write this information in Variables. 
+
 
