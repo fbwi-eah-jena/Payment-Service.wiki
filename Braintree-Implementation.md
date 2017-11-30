@@ -2,7 +2,7 @@
 
 The Braintree Credit Card checkout does not work right now. The following part should show how it should work and deals with a troubleshooting.
 
-###
+### How it Works
 
 The Braintree API supports VISA, MasterCard, MAESTRO and Discover. The following part of the documentation should show how the communication works and how it should be implemented. 
 
