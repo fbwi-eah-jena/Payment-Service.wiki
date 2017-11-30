@@ -342,7 +342,8 @@ gateway.transaction.sale({
 In this example we set a fix price of 10 euros. The payment method is selected in the next line. The option subitForSettlement determines whether an authorized transaction is submitted for settlement. 
 
 After this few lines of code you can start a transaction without any credit card information. The Braintree sandbox registers the transaction and displays it in the dashboard. The next step should be to create all information that are needed to create a transaction which works with real account information. 
- 
+
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/transactions_braintree.PNG?raw=true)
 
 In this picture you can see that there were transactions in the amount of 70 euros.
 When you want to pay by Credit Card you have to enter some data. The following data are important to pay with your credit card:
@@ -441,8 +442,12 @@ Where you can enable CVV rules:
 2. Under AVS or CVV, click options
 3. Here you can select the AVS or CVV criteria
 4. At the end click save
+
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/CVV_AVS.PNG?raw=true)
  
 Here you can see all criteria you can chooce:
+
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/CVV Options.PNG?raw=true)
  
 When you submit a transaction or verification request for a new payment method, Braintree pass the address and CVV information that we have provided to the issuing bank. If the bank approves, their approval response will also include AVS and CVV response codes. These codes indicate whether the numeric values in the address and CVV match their records.
 
