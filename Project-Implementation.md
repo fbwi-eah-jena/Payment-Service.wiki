@@ -304,4 +304,26 @@ The Braintree API supports VISA, MasterCard, MAESTRO and Discover. The following
 2.	Then the Server generates a client token and send it back to the client
 3.	If the Client SDK is initialized and all payment information are known, then the Braintree Server sends the information and returns a payment method nonce
 4.	Then you can send the payment method nonce to our server
-5.	Finally the server SDK create a transaction 
+5.	Finally the server SDK create a transaction
+
+**Generate a client token**
+
+The following lines of code should generate a client token what do we need to initialize the client SDK.
+ 
+    app.get("/client_token", function (req, res) {
+      gateway.clientToken.generate({}, function (err, response) {
+      res.send(response.clientToken);
+      });
+    });
+
+Returns a string which contains all authorization and configuration information your client needs to initialize the client SDK to communicate with Braintree.
+
+**Receive a payment method nonce from your client**
+
+First, I will explain to you what Payment method nonce means. Payment method nonce is a secure, one-time-use reference to payment information. It's the key element that allows your server to communicate sensitive payment information to Braintree without ever touching the raw data. For paying by credit card it is very important to take care of the credit card data of the customer. This method does not save date. It represents the costumer payment authorization and sends this authorization to our server.
+ 
+`var nonceFromTheClient = req.body.payment_method_nonce;`
+
+With this line of code, you can set the payment method to Payment Method nonce. 
+
+
