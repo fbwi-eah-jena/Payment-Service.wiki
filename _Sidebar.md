@@ -23,7 +23,7 @@
  * [Overview and Payment Methods](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-(View-2))
  * [Payment Succesful](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-Successful-(View-3))
  * [Payment Failed](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-Failed-(View-4))
-###[Braintree implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/General-Information)
+ ###[Braintree implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/General-Information)
 ## Starting the Payment-Service
  * [Database Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [PayPal API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
