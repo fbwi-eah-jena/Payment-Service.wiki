@@ -68,6 +68,8 @@ MerchantID:
 
 You can find your merchantId, if you navigate to Account and then click on Merchant Account Info.
 
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/MerchantID.png?raw=true)
+
 Public Key:
 
 To find your Public Key navigate to Settings and then to API Keys. On the top of the page you can find your Public Key. If no API keys appear, click Generate New API Key.
