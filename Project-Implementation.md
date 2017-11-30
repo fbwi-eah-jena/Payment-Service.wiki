@@ -494,12 +494,13 @@ This function sets the payment method specifically for the customer. Two functio
 
 If you will use the system live you need to create a production account. You must consider that the production account is not linked to the sandbox account. So, before you go live with the service make sure that the production account settings mirror the ones in your tested sandbox configuration. 
 In next step, update your server configuration.
-var gateway = braintree.connect({
-  environment: braintree.Environment.Production,
-  merchantId: "YOUR_PRODUCTION_MERCHANT_ID",
-  publicKey: "YOUR_PRODUCTION_PUBLIC_KEY",
-  privateKey: "YOUR_PRODUCTION_PRIVATE_KEY"
-});
+
+    var gateway = braintree.connect({
+      environment: braintree.Environment.Production,
+      merchantId: "YOUR_PRODUCTION_MERCHANT_ID",
+      publicKey: "YOUR_PRODUCTION_PUBLIC_KEY",
+      privateKey: "YOUR_PRODUCTION_PRIVATE_KEY"
+    });
 
 You can find the merchantId, publicKey and the privateKey in the same place as in the sandbox account. 
 
