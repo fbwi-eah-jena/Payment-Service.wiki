@@ -29,3 +29,4 @@
  * [Braintree API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [Nodemailer Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [Starting the Application](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#starting-the-application)
+ * [Use Payment-Service without MQTT](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#starting-the-application)
