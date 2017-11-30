@@ -24,6 +24,7 @@
  * [Payment Failed](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Payment-Failed-(View-4))
  ### [Braintree Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Braintree-Implementation)
  * [How it Works](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Braintree-Implementation#How-it-works)
+ * [Troubleshooting](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Braintree-Implementation#Troubleshooting)
 ## Starting the Payment-Service
  * [Database Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [PayPal API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
