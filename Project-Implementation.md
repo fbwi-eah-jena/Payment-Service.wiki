@@ -326,4 +326,54 @@ First, I will explain to you what Payment method nonce means. Payment method non
 
 With this line of code, you can set the payment method to Payment Method nonce. 
 
+Create a transaction
+The next step is to create a transaction. The following code create a transaction with the payment methode nonce. 
+gateway.transaction.sale({
+  amount: "10.00",
+  paymentMethodNonce: nonceFromTheClient,
+  options: {
+    submitForSettlement: true
+  }
+}, function (err, result) {
+});
+
+In this example we set a fix price of 10 euros. The payment method is selected in the next line. The option subitForSettlement determines whether an authorized transaction is submitted for settlement. 
+
+After this few lines of code you can start a transaction without any credit card information. The Braintree sandbox registers the transaction and displays it in the dashboard. The next step should be to create all information that are needed to create a transaction which works with real account information. 
+ 
+
+In this picture you can see that there were transactions in the amount of 70 euros.
+When you want to pay by Credit Card you have to enter some data. The following data are important to pay with your credit card:
+
+*  Cardholder
+*  Cardnumber
+*  Expiry Date
+*  CVV
+
+All this information need to be given. It should be possible that the customer set this information in die web frontend. After that, all information should be summarized into one object. 
+At this Point, paying with the credit card does not work anymore. I do not find a way to create this object successfully. So, the Braintree sandbox do not get any Costumer Information. In the next section, I will briefly show some variants that I have tried.
+
+**Troubleshooting**
+
+The following section shows a variant how I tried to pass the required information. I will explain what is being done here.
+The source code will be executed if you click on the button with the VISA logo.
+ 
+    router.get('/braintree_payment_start', function(req, res, next) {
+      // CREATE DATABASE CONNECTION
+      var db = mysql.createConnection({
+          host: conf.paymentdb.host,
+          user: conf.paymentdb.user,
+          password: conf.paymentdb.password,
+          database: conf.paymentdb.db
+      });
+      var nonceFromTheClient = req.body.payment_method_nonce;
+
+      // PARSE URL
+      var cardNo = url.parse(req.url, true).query.cardNo;
+      var code = url.parse(req.url, true).query.code;
+      var urldata = url.parse(req.url, true).query.orderid;
+      var orderid = JSON.parse(urldata);
+
+The first part is self-explanatory. Here the variables are set. I get the information for the credit card number and the CVV also from the URL.
+
 
