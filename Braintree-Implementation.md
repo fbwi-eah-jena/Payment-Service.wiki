@@ -1,8 +1,8 @@
 ## Implementing Braintree Credit Card Checkout
 
-The Braintree Credit Card checkout does not work right now. The following part should show how it should work and deals with a troubleshooting.
+**The Braintree Credit Card checkout does not work right now. The following part should show how it should work and deals with a troubleshooting.**
 
-### How it Works
+### How it works
 
 The Braintree API supports VISA, MasterCard, MAESTRO and Discover. The following part of the documentation should show how the communication works and how it should be implemented. 
 
@@ -62,7 +62,7 @@ When you want to pay by Credit Card you have to enter some data. The following d
 All this information need to be given. It should be possible that the customer set this information in die web frontend. After that, all information should be summarized into one object. 
 At this Point, paying with the credit card does not work anymore. I do not find a way to create this object successfully. So, the Braintree sandbox do not get any Costumer Information. In the next section, I will briefly show some variants that I have tried.
 
-**Troubleshooting**
+ ### Troubleshooting
 
 The following section shows a variant how I tried to pass the required information. I will explain what is being done here.
 The source code will be executed if you click on the button with the VISA logo.
@@ -203,7 +203,7 @@ There are many ways to set the values for customer, credit cards and payment met
 
 This function sets the payment method specifically for the customer. Two functions are summarized. 
 
-**Go live**
+ ### Go live
 
 If you will use the system live you need to create a production account. You must consider that the production account is not linked to the sandbox account. So, before you go live with the service make sure that the production account settings mirror the ones in your tested sandbox configuration. 
 In next step, update your server configuration.
