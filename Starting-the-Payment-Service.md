@@ -106,3 +106,10 @@ To start the Payment Service simply navigate into the root folder of the _Paymen
 Please note that the database and the MQTT need to be started to successfully run the Payment Service. Check the console for MQTT and Database connection status. If everything is connected it should look like this:
 
 ![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/service.PNG?raw=true)
+
+# Use Payment Service without the MQTT Broker
+
+The MQTT Broker controls the communication between the machines. So, if you want to use the Payment-Service without this communication you have to make sure that all data transferred from MQTT will be transferred on another way. 
+An example is the orderID. The OrderID is transmitted with MQTT message to the Payment-Service. Without the MQTT message you need to wright the OrderID manually in the database.
+
+Another example is the MQTT message, which was send when the payment is done or not done. If you want to make sure that it does not come to an error, you must handle with these messages. 
