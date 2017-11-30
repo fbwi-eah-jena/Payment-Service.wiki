@@ -444,3 +444,50 @@ Here you can see all criteria you can chooce:
  
 When you submit a transaction or verification request for a new payment method, Braintree pass the address and CVV information that we have provided to the issuing bank. If the bank approves, their approval response will also include AVS and CVV response codes. These codes indicate whether the numeric values in the address and CVV match their records.
 
+    gateway.transaction.sale({
+        amount: price,
+        paymentMethodNonce: nonceFromTheClient,
+        options: {
+          submitForSettlement: true
+        }
+    }, function (err, result) {
+        if (result.success) {
+          console.log('---Payment complete---');
+        } else {
+          console.log('---Payment failed---');
+        }
+       });
+    });
+    }
+  sqlquery(function(){
+  });
+});
+
+In the last step I start a transaction. If I now complete the order there are no error messages on the console, but it loads without stopping. So, I have only one option. End the process in the console. Because of this, there are no error messages I think he is still waiting for values needed to hand over.
+ 
+    gateway.customer.create({
+       customerId: "131866"
+       firstName: firstname
+       lastName: lastname,
+       streetAddress: street,
+       locality: city,
+       postalCode: citycode,
+       countryCodeAlpha2: "DE"
+    }, function (err, result) {
+       })
+
+There are many ways to set the values for customer, credit cards and payment methods. I tried different ways. One variant was to create a customer with a special payment method. 
+
+    gateway.customer.create({
+       firstName: firstname,
+       lastName: lastname,
+       paymentMethodNonce: nonceFromTheClient
+    }, function (err, result) {
+      result.success;
+      result.customer.id;
+      result.customer.paymentMethods[0].token;
+      });
+
+This function sets the payment method specifically for the customer. Two functions are summarized. 
+
+
