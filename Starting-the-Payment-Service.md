@@ -68,7 +68,7 @@ MerchantID:
 
 You can find your merchantId, if you navigate to Account and then click on Merchant Account Info.
 
-![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/MerchantID.png?raw=true)
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/MerchantID.PNG?raw=true)
 
 Public Key:
 
