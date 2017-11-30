@@ -447,7 +447,7 @@ Where you can enable CVV rules:
  
 Here you can see all criteria you can chooce:
 
-![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/CVV Options.PNG?raw=true)
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/CVV_Options.PNG?raw=true)
  
 When you submit a transaction or verification request for a new payment method, Braintree pass the address and CVV information that we have provided to the issuing bank. If the bank approves, their approval response will also include AVS and CVV response codes. These codes indicate whether the numeric values in the address and CVV match their records.
 
