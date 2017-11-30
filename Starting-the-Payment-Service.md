@@ -79,6 +79,8 @@ Private Key:
 
 To find your Private Key navigate to Settings and then to API Keys. In the API Keys Section, click View under the Private Key Column
 
+![](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/Public_Private.PNG?raw=true)
+
 
 # Nodemailer Configuration
 
