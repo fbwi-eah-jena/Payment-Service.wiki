@@ -16,6 +16,7 @@
  * Step 3: [Completing the data for checkout](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#step-3-completing-the-data-for-checkout)
  * Step 4: [Providing data for the overview page](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#step-4-providing-data-for-the-overview-page)
  * Step 5: [Implementing the PayPal Express Checkout](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#implementing-paypal-express-checkout)
+* Step 6: [Implementing the Braintree Credit Card Checkout](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Project-Implementation#implementing-paypal-express-checkout)
  ### [Frontend Implementation](https://github.com/fbwi-eah-jena/Payment-Service/wiki/General-Information)
  * [General Information](https://github.com/fbwi-eah-jena/Payment-Service/wiki/General-Information)
  * [Startpage](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Startpage-(View1))
