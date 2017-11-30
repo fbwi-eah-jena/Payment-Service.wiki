@@ -490,4 +490,21 @@ There are many ways to set the values for customer, credit cards and payment met
 
 This function sets the payment method specifically for the customer. Two functions are summarized. 
 
+**Go live**
+
+If you will use the system live you need to create a production account. You must consider that the production account is not linked to the sandbox account. So, before you go live with the service make sure that the production account settings mirror the ones in your tested sandbox configuration. 
+In next step, update your server configuration.
+var gateway = braintree.connect({
+  environment: braintree.Environment.Production,
+  merchantId: "YOUR_PRODUCTION_MERCHANT_ID",
+  publicKey: "YOUR_PRODUCTION_PUBLIC_KEY",
+  privateKey: "YOUR_PRODUCTION_PRIVATE_KEY"
+});
+
+You can find the merchantId, publicKey and the privateKey in the same place as in the sandbox account. 
+
+**Summary:**
+
+Implement a credit card payment service is very complex. You have to make sure that all information can provided to the Braintree sandbox account or the Braintree Production Account. I think I made a mistake while sending the data to the Braintree server. Maybe you can start at this point later in the project again
+
 
