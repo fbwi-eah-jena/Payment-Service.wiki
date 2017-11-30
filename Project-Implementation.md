@@ -401,4 +401,46 @@ In this part I tried to set the credit card parameters. In this example I have s
 
 In this part I get the information from the mySQL-Database and write this information in Variables. 
 
+    gateway.customer.create({
+        customerId: "131866"
+        firstName: firstname
+        lastName: lastname,
+        streetAddress: street,
+        locality: city,
+        postalCode: citycode,
+        countryCodeAlpha2: "DE"
+     }, function (err, result) {
+        });
+
+In this part I set the Information for the customer and saved it in a new customer object. I have set the customer id with a fixed value and all the other values are variable. Before you start the Payment service you can change the customer id also to a variable value. You can use for example the first column (Id column) from the mySQL database as a costumer id.  
+
+    gateway.creditCard.create(creditCardParams, function (err, response) {
+    });
+      gateway.paymentMethod.create({
+        paymentMethodNonce: nonceFromTheClient,
+        options: {
+            verifyCard: true,
+            verificationMerchantAccountId: "useYourMerchantId",
+          }
+        }, function (err, result) {
+          if (result.success) {
+            console.log('---varification complete---');
+          }
+          else {
+            console.log('---verification failed---');
+            console.log(err);
+          }
+      });
+
+Now I create a new credit card and set all information in this object. Here I also hand over the credit card parameters, which I have defined in the function before. The option verify card should verify all the information I hand over. Braintree evaluates the correctness of the credit card number and checks whether the expiration date has been exceeded. If the verification was successful you get an information on your console that the Verfification was successful. You also get informend, when the Verification was failed. You have the choice to enable CVV rules on the Braintree Control Panel.
+Many banks approve transactions even if the address information or Card Verification Value (CVV) included with the transaction doesn’t match what they have on file. Braintree offer customizable Address Verification System (AVS) and CVV rules as part of the Basic Fraud Tools, so you can help ensure that only authorized users of a credit card are able to make purchases. We use only CVV.
+Where you can enable CVV rules:
+1. In your Braintree sandbox account you navigate to settings then to Processing and then to Fraud Tools
+2. Under AVS or CVV, click options
+3. Here you can select the AVS or CVV criteria
+4. At the end click save
+ 
+Here you can see all criteria you can chooce:
+ 
+When you submit a transaction or verification request for a new payment method, Braintree pass the address and CVV information that we have provided to the issuing bank. If the bank approves, their approval response will also include AVS and CVV response codes. These codes indicate whether the numeric values in the address and CVV match their records.
 
