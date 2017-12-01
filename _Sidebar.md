@@ -29,7 +29,7 @@
 ## Starting the Payment-Service
  * [Database Setup](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [PayPal API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
- * [Braintree API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
+ * [Braintree API Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#braintree-api-configuration)
  * [Nodemailer Configuration](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#nodemailer-configuration)
  * [Starting the Application](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#starting-the-application)
  * [Use Payment-Service without MQTT](https://github.com/fbwi-eah-jena/Payment-Service/wiki/Starting-the-Payment-Service#use-payment-service-without-the-mqtt-broker)
