@@ -14,6 +14,19 @@ The Braintree API supports VISA, MasterCard, MAESTRO and Discover. The following
 4.	Then you can send the payment method nonce to our server
 5.	Finally the server SDK create a transaction
 
+**Installing the braintree-express-checkout module**
+
+First, you need to install Braintree.
+The braintree-express-checkout module is responsible for the credit card payment process.
+
+To install the url module, navigate into the payment service root folder and type this into your console:
+
+`$ npm install braintree`
+
+The node package manager should now install the braintree-express-checkout module
+
+If you need further information regarding the url module please visit the [GitHub documentation](https://github.com/braintree/braintree_express_example).
+
 **Generate a client token**
 
 The following lines of code should generate a client token what do we need to initialize the client SDK.
