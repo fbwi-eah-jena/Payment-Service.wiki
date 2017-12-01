@@ -116,4 +116,15 @@ Please note that the database and the MQTT need to be started to successfully ru
 The MQTT Broker controls the communication between the machines. So, if you want to use the Payment-Service without this communication you have to make sure that all data transferred from MQTT will be transferred on another way. 
 An example is the orderID. The OrderID is transmitted with MQTT message to the Payment-Service. Without the MQTT message you need to wright the OrderID manually in the database.
 
+In the following picture you can see all columns of the table you should have already added:
+
+![Table](https://github.com/fbwi-eah-jena/Payment-Service/blob/master/images/DB.PNG?raw=true)
+
+If you have to use the Payment-Service without MQTT you have to fill in the following colums yourself:
+* token
+* json
+* orderId
+
+The values ​​come from the order service and must be entered manually in the database.
+
 Another example is the MQTT message, which was send when the payment is done or not done. If you want to make sure that it does not come to an error, you must handle with these messages. 
